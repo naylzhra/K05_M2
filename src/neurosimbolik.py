@@ -32,32 +32,11 @@ def _peta_kueri(path=config.PATH_KUERI_PROLOG):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
-KELAS_CADANGAN = {
-    "R03": ("calon_b", "pendaki_check_in_lengkap"),
-    "R05": ("calon_b", "pendaki_diizinkan_mendaki"),
-    "R06": ("kelompok_c", "kelompok_valid"),
-    "R07": ("pendaki_d", "pendaki_mancanegara_registrasi_sesuai"),
-    "R08": ("guide1", "rasio_guide_sesuai"),
-    "R09": ("pendaki6", "asuransi_pendaki_sesuai"),
-    "R10": ("pendaki10", "pendaki_anak_memenuhi_syarat"),
-    "R11": ("pendaki_h", "pendaki_jalur_sesuai"),
-    "R13": ("pendaki_i", "pendaki_check_out_lengkap"),
-    "R15": ("aktivitas_memancing1", "aktivitas_memancing_diperbolehkan"),
-    "R16": ("penyedia1", "penyedia_memenuhi_ambang"),
-    "R20": ("pendaki_f", "pendaki_overtime_auto_blacklist"),
-    "R22": ("pendaki_j", "pendaki_mendapat_refund"),
-}
-
 def _pilih_kueri(pertanyaan_item, keluaran):
     qid = pertanyaan_item.get("id")
     peta = _peta_kueri()
     if qid in peta:
         return peta[qid]["individu"], peta[qid]["kelas"]
-
-    kandidat = [a for a in pertanyaan_item.get("aturan_terkait", []) if a in KELAS_CADANGAN]
-    if len(kandidat) == 1:
-        individu, kelas = KELAS_CADANGAN[kandidat[0]]
-        return individu, kelas
     return None, None
 
 def verifikasi(pertanyaan_item, keluaran):

@@ -48,8 +48,6 @@ def hitung(path=config.PATH_HASIL):
 def _sel(benar, dinilai, jumlah):
     if dinilai is None or dinilai == 0 or benar is None:
         return "Tidak diuji"
-    if dinilai < jumlah:
-        return f"{benar}/{dinilai}*"
     return f"{benar}/{dinilai}"
 
 def markdown(ringkasan):
