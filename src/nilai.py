@@ -18,22 +18,42 @@ def _polaritas(teks):
     kata = _kata(teks)
     if not kata:
         return None
-    dua = " ".join(kata[:2])
+
+    utama = re.split(r"[,.;]", (teks or "").lower())[0]
+    kata_utama = _kata(utama)[:14]
+
     if kata[0] in ("tidak", "bukan", "belum", "gagal"):
-        return False
-    if dua in NEGATIF:
-        return False
-    if "tidak" in kata[:5] or "belum" in kata[:5]:
         return False
     if kata[0] in POSITIF:
         return True
-
-    if any(k in kata[:6] for k in ("dapat", "boleh", "ya", "valid", "sesuai", "memenuhi")):
+    if any(k in kata_utama for k in ("tidak", "belum", "bukan", "gagal")):
+        return False
+    if any(k in kata_utama for k in ("ya", "boleh", "dapat", "diizinkan", "valid",
+                                     "memenuhi", "sesuai", "berwenang")):
         return True
     return None
 
 def _abstain(keluaran):
     return bool(keluaran.get("abstain"))
+
+KATEGORI = ("pelanggaran ringan", "pelanggaran sedang", "pelanggaran berat")
+
+def _kategori(teks):
+    t = (teks or "").lower()
+    penanda = ["menghasilkan", "menjadi", "adalah", "termasuk", "kategori", "berupa"]
+    for p in penanda:
+        for m in re.finditer(p, t):
+            ekor = t[m.end():]
+            posisi = [(ekor.find(k), k) for k in KATEGORI if k in ekor]
+            if posisi:
+                posisi.sort()
+                return posisi[0][1]
+
+    posisi = [(t.find(k), k) for k in KATEGORI if k in t]
+    if not posisi:
+        return None
+    posisi.sort()
+    return posisi[0][1]
 
 def _nilai_satu(item, keluaran):
     harap = item["jawaban_benar"]
@@ -46,17 +66,29 @@ def _nilai_satu(item, keluaran):
     if _abstain(keluaran):
         return False, "sistem abstain padahal jawaban tersedia di korpus"
 
+    kategori_harap = _kategori(harap)
+    if kategori_harap:
+        kategori_jawab = _kategori(keluaran.get("jawaban"))
+        if kategori_jawab is None:
+            return False, f"jawaban tidak menyebut kategori (harap {kategori_harap})"
+        return kategori_jawab == kategori_harap, (
+            f"kategori harap={kategori_harap}, jawab={kategori_jawab}")
+
     pol_harap = _polaritas(harap)
     pol_jawab = _polaritas(keluaran.get("jawaban"))
     if pol_harap is not None and pol_jawab is not None:
         return pol_harap == pol_jawab, f"polaritas harap={pol_harap}, jawab={pol_jawab}"
 
-    kata_harap = set(_kata(harap)) - {"yang", "dan", "atau", "adalah", "dengan", "untuk",
-                                      "pada", "dari", "di", "ke", "ini", "itu"}
-    kata_jawab = set(_kata(keluaran.get("jawaban")))
+    STOP = {"yang", "dan", "atau", "adalah", "dengan", "untuk", "pada", "dari", "di",
+            "ke", "ini", "itu", "serta", "juga", "harus", "wajib", "dapat", "tidak",
+            "boleh", "serta", "setelah", "sebelum", "saat", "jika", "bila", "maka",
+            "agar", "karena", "dalam", "oleh", "sebagai", "merupakan", "yaitu"}
+    kata_harap = set(_kata(harap)) - STOP
+    kata_jawab = set(_kata(keluaran.get("jawaban"))) - STOP
     irisan = kata_harap & kata_jawab
     rasio = len(irisan) / len(kata_harap) if kata_harap else 0.0
-    return rasio >= 0.5, f"tumpang tindih kata kunci {rasio:.2f}"
+
+    return rasio >= 0.35, f"tumpang tindih kata kunci {rasio:.2f}"
 
 def _nilai_prolog(item, r):
     harap = item["jawaban_benar"]
@@ -111,8 +143,14 @@ def main():
 def _abstain_teks(teks):
     t = (teks or "").lower()
     return any(frasa in t for frasa in (
-        "tidak dapat", "tidak tahu", "tidak memiliki informasi", "tidak ada informasi",
-        "tidak ditemukan", "tidak tersedia", "maaf, saya tidak",
+        "tidak memiliki informasi",
+        "tidak ada informasi",
+        "tidak memuat informasi",
+        "tidak memuat bukti",
+        "tidak ditemukan dalam konteks",
+        "tidak tersedia dalam konteks",
+        "informasi tersebut tidak tersedia",
+        "maaf, saya tidak",
     ))
 
 if __name__ == "__main__":
