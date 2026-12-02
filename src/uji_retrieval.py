@@ -47,19 +47,23 @@ def _retrieval_graf(pertanyaan, chunks, indeks, k):
     dasar = _retrieval_vektor(pertanyaan, chunks, indeks, max(2, k // 2))
     return graf_pengetahuan.perkaya(pertanyaan, dasar, chunks, k)
 
+def _retrieval_hibrida(pertanyaan, chunks, indeks, k):
+    import retrieval
+
+    return [c for c, _ in retrieval.cari(pertanyaan, chunks, k)]
+
 STRATEGI = {
     "vektor": _retrieval_vektor,
     "vektor_perluasan": _retrieval_vektor_perluasan,
     "graf_neo4j": _retrieval_graf,
+    "hibrida": _retrieval_hibrida,
 }
 
 def _muat_indeks(chunks):
-    hasil = {}
-    for i in range(0, len(chunks), 16):
-        batch = chunks[i:i + 16]
-        for c, v in zip(batch, llm.embed([c["teks"] for c in batch])):
-            hasil[c["id"]] = v
-    return hasil
+    import retrieval
+
+    matriks = retrieval.embedding_chunk(chunks)
+    return {c["id"]: matriks[i].tolist() for i, c in enumerate(chunks)}
 
 def evaluasi(k=config.JUMLAH_CHUNK):
     chunks = korpus.muat_chunk()
