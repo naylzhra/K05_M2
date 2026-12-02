@@ -1,5 +1,6 @@
 import config
 import llm
+import retrieval
 
 
 def ambil_chunk(pertanyaan, chunks, k=config.JUMLAH_CHUNK):
@@ -13,9 +14,10 @@ def ambil_chunk(pertanyaan, chunks, k=config.JUMLAH_CHUNK):
         k           jumlah chunk yang diambil
 
     Keluaran berupa list chunk terurut dari yang paling relevan.
-    Metode retrieval ditentukan oleh kelompok.
+    Metode: retrieval hibrida BM25 + dense embedding (config.MODEL_EMBEDDING) yang
+    digabung dengan Reciprocal Rank Fusion, lalu chunk yang isinya hampir identik dilewati
     """
-    raise NotImplementedError("ambil_chunk belum diimplementasikan")
+    return [chunk for chunk, _ in retrieval.cari(pertanyaan, chunks, k)]
 
 
 def buat_jawaban(pertanyaan, chunk_terambil):
