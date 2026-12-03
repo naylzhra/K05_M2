@@ -1,0 +1,23 @@
+{
+  "CQ01": {"individu": "calon_a", "kelas": "pendaki_diizinkan_mendaki"},
+  "CQ02": {"individu": "calon_b", "kelas": "pendaki_diizinkan_mendaki"},
+  "CQ03": {"individu": "kelompok_c", "kelas": "kelompok_valid"},
+  "CQ04": {"individu": "pendaki_d", "kelas": "pendaki_mancanegara_registrasi_sesuai"},
+  "CQ05": {"individu": "guide1", "kelas": "rasio_guide_sesuai"},
+  "CQ06": {"individu": "pendaki6", "kelas": "asuransi_pendaki_sesuai"},
+  "CQ07": {"individu": "pendaki_e", "kelas": "pendaki_anak_memenuhi_syarat"},
+  "CQ08": {"individu": "pendaki10", "kelas": "pendaki_anak_memenuhi_syarat"},
+  "CQ09": {"individu": "pelaku1", "kelas": "pelaku_akumulasi_sedang"},
+  "CQ10": {"individu": "pelaku2", "kelas": "pelaku_akumulasi_berat"},
+  "CQ11": {"individu": "pendaki_f", "kelas": "pendaki_overtime_auto_blacklist"},
+  "CQ12": {"individu": "pendaki_g", "kelas": "pendaki_overtime_wajib_lapor_dan_denda"},
+  "CQ13": {"individu": "pendaki_h", "kelas": "pendaki_jalur_sesuai"},
+  "CQ14": {"individu": "pendaki_i", "kelas": "pendaki_check_out_lengkap"},
+  "CQ15": {"individu": "penyedia1", "kelas": "penyedia_memenuhi_ambang"},
+  "CQ16": {"individu": "aktivitas_memancing1", "kelas": "aktivitas_pada_satwa_terlarang"},
+  "CQ17": {"individu": "pendaki_j", "kelas": "pendaki_mendapat_refund"},
+  "P01": {"individu": "calon_b", "kelas": "pendaki_check_in_lengkap"},
+  "P02": {"individu": "guide1", "kelas": "rasio_guide_sesuai"},
+  "P03": {"individu": "penyedia1", "kelas": "penyedia_memenuhi_ambang"},
+  "P04": {"individu": "pendaki10", "kelas": "pendaki_anak_memenuhi_syarat"}
+}
