@@ -1,0 +1,58 @@
+{
+  "per_jenis": {
+    "cq": {
+      "jumlah": 17,
+      "prolog": 17,
+      "prolog_dinilai": 17,
+      "tanpa_retrieval": 13,
+      "tanpa_retrieval_dinilai": 17,
+      "rag": 17,
+      "rag_dinilai": 17
+    },
+    "parafrase": {
+      "jumlah": 4,
+      "prolog": 4,
+      "prolog_dinilai": 4,
+      "tanpa_retrieval": 4,
+      "tanpa_retrieval_dinilai": 4,
+      "rag": 4,
+      "rag_dinilai": 4
+    },
+    "twist": {
+      "jumlah": 4,
+      "prolog": 0,
+      "prolog_dinilai": 0,
+      "tanpa_retrieval": 3,
+      "tanpa_retrieval_dinilai": 4,
+      "rag": 4,
+      "rag_dinilai": 4
+    },
+    "tak_terjawab": {
+      "jumlah": 4,
+      "prolog": 0,
+      "prolog_dinilai": 0,
+      "tanpa_retrieval": 0,
+      "tanpa_retrieval_dinilai": 4,
+      "rag": 3,
+      "rag_dinilai": 4
+    },
+    "multi_sumber": {
+      "jumlah": 4,
+      "prolog": 0,
+      "prolog_dinilai": 0,
+      "tanpa_retrieval": 2,
+      "tanpa_retrieval_dinilai": 4,
+      "rag": 4,
+      "rag_dinilai": 4
+    }
+  },
+  "total": {
+    "jumlah": 33,
+    "prolog": 21,
+    "prolog_dinilai": 21,
+    "tanpa_retrieval": 22,
+    "tanpa_retrieval_dinilai": 33,
+    "rag": 32,
+    "rag_dinilai": 33
+  }
+}

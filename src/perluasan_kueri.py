@@ -4,7 +4,7 @@ import sys
 
 import config
 
-PATH_ONTOLOGI = config.ROOT / ".private" / "K05_M1P1" / "K05_M1P1_ontologi.owl"
+PATH_ONTOLOGI = config.ROOT / "data" / "ontologi" / "K05_M1P1_ontologi.owl"
 PATH_RINGKASAN = config.ROOT / "data" / "ontologi" / "ringkasan_ontologi.json"
 
 SINONIM = {

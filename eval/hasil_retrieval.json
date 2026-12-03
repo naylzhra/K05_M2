@@ -1,0 +1,26 @@
+{
+  "vektor": {
+    "recall_sumber": 0.9138,
+    "cakupan_aturan": 0.8678,
+    "n_pertanyaan": 33,
+    "k": 5
+  },
+  "vektor_perluasan": {
+    "recall_sumber": 0.8621,
+    "cakupan_aturan": 0.8448,
+    "n_pertanyaan": 33,
+    "k": 5
+  },
+  "graf_neo4j": {
+    "recall_sumber": 0.9138,
+    "cakupan_aturan": 0.7989,
+    "n_pertanyaan": 33,
+    "k": 5
+  },
+  "hibrida": {
+    "recall_sumber": 0.9425,
+    "cakupan_aturan": 0.9195,
+    "n_pertanyaan": 33,
+    "k": 5
+  }
+}

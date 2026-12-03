@@ -1,0 +1,170 @@
+[
+  {
+    "pertanyaan_id": "CQ01",
+    "kueri": "classify(calon_a, pendaki_diizinkan_mendaki)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": true,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "CQ02",
+    "kueri": "classify(calon_b, pendaki_diizinkan_mendaki)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r05,pendaki_check_in_lengkap(calon_b))]"
+  },
+  {
+    "pertanyaan_id": "CQ03",
+    "kueri": "classify(kelompok_c, kelompok_valid)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r06,1>=2)]"
+  },
+  {
+    "pertanyaan_id": "CQ04",
+    "kueri": "classify(pendaki_d, pendaki_mancanegara_registrasi_sesuai)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r07,pendaki_mancanegara_ber_t_o(pendaki_d))]"
+  },
+  {
+    "pertanyaan_id": "CQ05",
+    "kueri": "classify(guide1, rasio_guide_sesuai)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r08,sebelum_ketentuan_2026(date(2026,2,15))),gagal(r08,5=<4)]"
+  },
+  {
+    "pertanyaan_id": "CQ06",
+    "kueri": "classify(pendaki6, asuransi_pendaki_sesuai)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": true,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "CQ07",
+    "kueri": "classify(pendaki_e, pendaki_anak_memenuhi_syarat)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": null,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "CQ08",
+    "kueri": "classify(pendaki10, pendaki_anak_memenuhi_syarat)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r10,didampingi_oleh(pendaki10,_1432)),gagal(r10,didampingi_oleh(pendaki10,_1450))]"
+  },
+  {
+    "pertanyaan_id": "CQ09",
+    "kueri": "classify(pelaku1, pelaku_akumulasi_sedang)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": null,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "CQ10",
+    "kueri": "classify(pelaku2, pelaku_akumulasi_berat)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": null,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "CQ11",
+    "kueri": "classify(pendaki_f, pendaki_overtime_auto_blacklist)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": true,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "CQ12",
+    "kueri": "classify(pendaki_g, pendaki_overtime_wajib_lapor_dan_denda)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r20,\\+pendaki_overtime_dikecualikan(pendaki_g))]"
+  },
+  {
+    "pertanyaan_id": "CQ13",
+    "kueri": "classify(pendaki_h, pendaki_jalur_sesuai)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r11,triple(pendaki_h,jalur_sesuai_e_tiket,true)),gagal(r11,triple(pendaki_h,pendakian_khusus,true))]"
+  },
+  {
+    "pertanyaan_id": "CQ14",
+    "kueri": "classify(pendaki_i, pendaki_check_out_lengkap)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r13,triple(pendaki_i,sampah_pilahan_diserahkan,true))]"
+  },
+  {
+    "pertanyaan_id": "CQ15",
+    "kueri": "classify(penyedia1, penyedia_memenuhi_ambang)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r16,10>=25)]"
+  },
+  {
+    "pertanyaan_id": "CQ16",
+    "kueri": "classify(aktivitas_memancing1, aktivitas_pada_satwa_terlarang)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r15,triple(aktivitas_memancing1,tindakan_satwa_umum,true))]"
+  },
+  {
+    "pertanyaan_id": "CQ17",
+    "kueri": "classify(pendaki_j, pendaki_mendapat_refund)",
+    "hasil_prolog": true,
+    "arah_jawaban_rag": true,
+    "bertentangan": false,
+    "alasan_prolog": null
+  },
+  {
+    "pertanyaan_id": "P01",
+    "kueri": "classify(calon_b, pendaki_check_in_lengkap)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r03,triple(calon_b,surat_sehat_h_min_1,true))]"
+  },
+  {
+    "pertanyaan_id": "P02",
+    "kueri": "classify(guide1, rasio_guide_sesuai)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r08,sebelum_ketentuan_2026(date(2026,2,15))),gagal(r08,5=<4)]"
+  },
+  {
+    "pertanyaan_id": "P03",
+    "kueri": "classify(penyedia1, penyedia_memenuhi_ambang)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r16,10>=25)]"
+  },
+  {
+    "pertanyaan_id": "P04",
+    "kueri": "classify(pendaki10, pendaki_anak_memenuhi_syarat)",
+    "hasil_prolog": false,
+    "arah_jawaban_rag": false,
+    "bertentangan": false,
+    "alasan_prolog": "[gagal(r10,didampingi_oleh(pendaki10,_1432)),gagal(r10,didampingi_oleh(pendaki10,_1450))]"
+  }
+]

@@ -60,9 +60,11 @@ def _nyata(pertanyaan, kandidat, k):
         with driver.session() as sesi:
             for c in kandidat:
                 rec = sesi.run(
-                    "MATCH (c:Chunk {id: $id})-[:MERUJUK|MEMUAT]-(tetangga:Chunk) "
-                    "RETURN tetangga.id AS id",
-                    id=c["id"],
+                    "MATCH (c:Chunk {id: $id})-[:MERUJUK|MEMUAT]-(jembatan)-[:MERUJUK|MEMUAT]-(tetangga:Chunk) "
+                    "WHERE tetangga.id <> c.id "
+                    "RETURN tetangga.id AS id, count(DISTINCT jembatan) AS bobot "
+                    "ORDER BY bobot DESC, id LIMIT $batas",
+                    id=c["id"], batas=k,
                 )
                 for row in rec:
                     if row["id"] not in hasil:

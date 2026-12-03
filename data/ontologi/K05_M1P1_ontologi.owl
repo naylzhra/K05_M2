@@ -1,0 +1,1745 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/asus/ontologies/2026/9/untitled-ontology-4/"
+     xml:base="http://www.semanticweb.org/asus/ontologies/2026/9/untitled-ontology-4/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:aturan-pendakian-rinjani="http://example.org/k05/aturan-pendakian-rinjani#">
+    <owl:Ontology rdf:about="http://example.org/k05/aturan-pendakian-rinjani"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#bekerjaPada -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#bekerjaPada">
+        <rdfs:comment>R08</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#beranggota -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#beranggota">
+        <rdfs:comment>R06</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#dibatalkanMendakiKarena -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#dibatalkanMendakiKarena">
+        <rdfs:comment>R22</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#didampingiOleh -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#didampingiOleh">
+        <owl:inverseOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#mendampingi"/>
+        <rdfs:comment>R10</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#memilikiAsuransi -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#memilikiAsuransi">
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#memilikiETiket -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#memilikiETiket">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:comment>R02, R03</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#mendampingi -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#mendampingi">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:comment>R08, R10</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#menggunakanJasa -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#menggunakanJasa">
+        <rdfs:comment>R07</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#barangKemasanTerlarang -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#barangKemasanTerlarang">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R04, R14</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#bebanKg -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#bebanKg">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>R08</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#checkInTerverifikasi -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#checkInTerverifikasi">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R05</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#checkOutDilakukan -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#checkOutDilakukan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R13</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#dataAsuransiTerisi -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#dataAsuransiTerisi">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R01</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#dataBookingTerisi -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#dataBookingTerisi">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R01</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#durasiHariOvertime -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#durasiHariOvertime">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>R20</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#durasiSesuaiTiket -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#durasiSesuaiTiket">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R13</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#identitasBerlaku -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#identitasBerlaku">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R03</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#informedConsentTerisi -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#informedConsentTerisi">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R01</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#izinOrangTuaDiserahkan -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#izinOrangTuaDiserahkan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R10</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#jalurSesuaiETiket -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#jalurSesuaiETiket">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R11</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#kuotaTersedia -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#kuotaTersedia">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R01</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#memancingDiTepiDanauSegaraAnak -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#memancingDiTepiDanauSegaraAnak">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R15</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#membawaTrashBag -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#membawaTrashBag">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R12</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#menyimpanChecklistSampah -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#menyimpanChecklistSampah">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R12</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#menyimpanETiket -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#menyimpanETiket">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R12</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#nomorAturan -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#nomorAturan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>R17</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#packOutDilakukan -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#packOutDilakukan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R13</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#pembayaranTerkonfirmasi -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#pembayaranTerkonfirmasi">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R02</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#pemberitahuanBersyaratDipenuhi -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#pemberitahuanBersyaratDipenuhi">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R11</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#pendakianKhusus -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#pendakianKhusus">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R11</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#perlengkapanSesuaiChecklist -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#perlengkapanSesuaiChecklist">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R04</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#persenProdukLokal -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#persenProdukLokal">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>R16</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#persetujuanTODiperoleh -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#persetujuanTODiperoleh">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R07</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#registrasiLangsung -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#registrasiLangsung">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R07</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#safetyBriefingDiikuti -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#safetyBriefingDiikuti">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R05</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#sampahPilahanDiserahkan -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#sampahPilahanDiserahkan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R13</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#suratSehatH-1 -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#suratSehatH-1">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R03</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#tindakanSatwaUmum -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#tindakanSatwaUmum">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R15</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#usia -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#usia">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>R10</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#wadahGunaUlang -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#wadahGunaUlang">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R04, R14</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#waktuSesuaiETiket -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/k05/aturan-pendakian-rinjani#waktuSesuaiETiket">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>R11</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AktivitasMemancingDiperbolehkan -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AktivitasMemancingDiperbolehkan">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwa"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#memancingDiTepiDanauSegaraAnak"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#tindakanSatwaUmum"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R15</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwa -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwa">
+        <rdfs:comment>R15</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwaTerlarang -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwaTerlarang">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwa"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#tindakanSatwaUmum"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R15</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Asuransi -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Asuransi">
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AsuransiPemanduSesuai -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPemanduSesuai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PemanduGunung"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#memilikiAsuransi"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AsuransiPendakiSesuai -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPendakiSesuai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#memilikiAsuransi"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Asuransi"/>
+        <owl:disjointWith rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar"/>
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Asuransi"/>
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#ETiket -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#ETiket">
+        <rdfs:comment>R02, R03</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#ForceMajeure -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#ForceMajeure">
+        <rdfs:comment>R22</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#GangguanSistem -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#GangguanSistem">
+        <rdfs:comment>R22</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Guide -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Guide">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PemanduGunung"/>
+        <rdfs:comment>R08, R10</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Kelompok -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Kelompok">
+        <rdfs:comment>R06</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#KelompokValid -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#KelompokValid">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Kelompok"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#beranggota"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R06</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran">
+        <rdfs:comment>R17</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PelanggaranBerat -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PelanggaranBerat">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#nomorAturan"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+                                    </rdf:Description>
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:disjointWith rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PelanggaranRingan"/>
+        <owl:disjointWith rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PelanggaranSedang"/>
+        <rdfs:comment>R17</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PelanggaranRingan -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PelanggaranRingan">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#nomorAturan"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</xsd:minInclusive>
+                                    </rdf:Description>
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:disjointWith rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PelanggaranSedang"/>
+        <rdfs:comment>R17</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PelanggaranSedang -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PelanggaranSedang">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#nomorAturan"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</xsd:minInclusive>
+                                    </rdf:Description>
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R17</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PemanduGunung -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PemanduGunung">
+        <rdfs:comment>R06, R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki">
+        <rdfs:comment>R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R20, R22</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiAnak -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiAnak">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#usia"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R10</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiAnakMemenuhiSyarat -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiAnakMemenuhiSyarat">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiAnak"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#didampingiOleh"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Guide"/>
+                                    <owl:Class>
+                                        <owl:intersectionOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiBerpengalaman"/>
+                                            <owl:Restriction>
+                                                <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#usia"/>
+                                                <owl:someValuesFrom>
+                                                    <rdfs:Datatype>
+                                                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                                        <owl:withRestrictions rdf:parseType="Collection">
+                                                            <rdf:Description>
+                                                                <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</xsd:minExclusive>
+                                                            </rdf:Description>
+                                                        </owl:withRestrictions>
+                                                    </rdfs:Datatype>
+                                                </owl:someValuesFrom>
+                                            </owl:Restriction>
+                                        </owl:intersectionOf>
+                                    </owl:Class>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#izinOrangTuaDiserahkan"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R10</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiBerbayar -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiBerbayar">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiSiapBayar"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#pembayaranTerkonfirmasi"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#memilikiETiket"/>
+                <owl:someValuesFrom rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#ETiket"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>R02</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiBerpengalaman -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiBerpengalaman">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <rdfs:comment>R10</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiCheckInLengkap -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiCheckInLengkap">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#memilikiETiket"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#ETiket"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#identitasBerlaku"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#suratSehatH-1"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R03</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiCheckOutLengkap -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiCheckOutLengkap">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#checkOutDilakukan"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#durasiSesuaiTiket"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#packOutDilakukan"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#sampahPilahanDiserahkan"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R13</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiDiizinkanMendaki -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiDiizinkanMendaki">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiCheckInLengkap"/>
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiPackIn"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#checkInTerverifikasi"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#safetyBriefingDiikuti"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R05</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiJalurSesuai -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiJalurSesuai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#jalurSesuaiETiket"/>
+                                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                                    </owl:Restriction>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#waktuSesuaiETiket"/>
+                                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#pemberitahuanBersyaratDipenuhi"/>
+                                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                                    </owl:Restriction>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#pendakianKhusus"/>
+                                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R11</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiKemasanSesuai -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiKemasanSesuai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#barangKemasanTerlarang"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#wadahGunaUlang"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R14</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiKewajibanPendakianTerpenuhi -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiKewajibanPendakianTerpenuhi">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#membawaTrashBag"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#menyimpanChecklistSampah"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#menyimpanETiket"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R12</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegara -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegara">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <owl:disjointWith rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PendakiNusantara"/>
+        <rdfs:comment>R07</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegaraBerTO -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegaraBerTO">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegara"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#menggunakanJasa"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#TrekkingOrganizer"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R07</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegaraRegistrasiSesuai -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegaraRegistrasiSesuai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegaraBerTO"/>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#persetujuanTODiperoleh"/>
+                                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#registrasiLangsung"/>
+                                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                            </owl:Restriction>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R07</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiMendapatRefund -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiMendapatRefund">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#dibatalkanMendakiKarena"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#ForceMajeure"/>
+                                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#GangguanSistem"/>
+                                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R22</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiNusantara -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiNusantara">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <rdfs:comment>R06</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiNusantaraTerdampingi -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiNusantaraTerdampingi">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiNusantara"/>
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiTerdampingi"/>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R06</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiOvertimeAutoBlacklist -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiOvertimeAutoBlacklist">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiOvertimeWajibLaporDanDenda"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#durasiHariOvertime"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</xsd:minExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R20</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiOvertimeWajibLaporDanDenda -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiOvertimeWajibLaporDanDenda">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#durasiHariOvertime"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R20</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiPackIn -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiPackIn">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiKemasanSesuai"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#perlengkapanSesuaiChecklist"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R04, R14</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiSiapBayar -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiSiapBayar">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#dataAsuransiTerisi"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#dataBookingTerisi"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#informedConsentTerisi"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#kuotaTersedia"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R01</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiTerdampingi -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiTerdampingi">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#didampingiOleh"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PemanduGunung"/>
+                                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiBerpengalaman"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R06</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental">
+        <rdfs:comment>R22</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PenyediaMakananMinuman -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PenyediaMakananMinuman">
+        <rdfs:comment>R16</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PenyediaMemenuhiAmbang -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PenyediaMemenuhiAmbang">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PenyediaMakananMinuman"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#persenProdukLokal"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R16</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Porter -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Porter">
+        <rdfs:subClassOf rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PemanduGunung"/>
+        <rdfs:comment>R09</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#RasioGuideSesuai -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#RasioGuideSesuai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Guide"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#bekerjaPada"/>
+                        <owl:someValuesFrom rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#TrekkingOrganizer"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#mendampingi"/>
+                        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">4</owl:maxQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#bebanKg"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>R08</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#TrekkingOrganizer -->
+
+    <owl:Class rdf:about="http://example.org/k05/aturan-pendakian-rinjani#TrekkingOrganizer">
+        <rdfs:comment>R07, R08</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AktivitasMemancing1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AktivitasMemancing1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AktivitasPadaSatwa"/>
+        <aturan-pendakian-rinjani:memancingDiTepiDanauSegaraAnak rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:memancingDiTepiDanauSegaraAnak>
+        <aturan-pendakian-rinjani:tindakanSatwaUmum rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:tindakanSatwaUmum>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#CalonA -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#CalonA">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:memilikiETiket rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#ETiketCalonA"/>
+        <aturan-pendakian-rinjani:barangKemasanTerlarang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:barangKemasanTerlarang>
+        <aturan-pendakian-rinjani:checkInTerverifikasi rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:checkInTerverifikasi>
+        <aturan-pendakian-rinjani:identitasBerlaku rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:identitasBerlaku>
+        <aturan-pendakian-rinjani:perlengkapanSesuaiChecklist rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:perlengkapanSesuaiChecklist>
+        <aturan-pendakian-rinjani:safetyBriefingDiikuti rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:safetyBriefingDiikuti>
+        <aturan-pendakian-rinjani:suratSehatH-1 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:suratSehatH-1>
+        <aturan-pendakian-rinjani:wadahGunaUlang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:wadahGunaUlang>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#CalonB -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#CalonB">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:barangKemasanTerlarang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:barangKemasanTerlarang>
+        <aturan-pendakian-rinjani:checkInTerverifikasi rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:checkInTerverifikasi>
+        <aturan-pendakian-rinjani:identitasBerlaku rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:identitasBerlaku>
+        <aturan-pendakian-rinjani:perlengkapanSesuaiChecklist rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:perlengkapanSesuaiChecklist>
+        <aturan-pendakian-rinjani:safetyBriefingDiikuti rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:safetyBriefingDiikuti>
+        <aturan-pendakian-rinjani:suratSehatH-1 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:suratSehatH-1>
+        <aturan-pendakian-rinjani:wadahGunaUlang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:wadahGunaUlang>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#ETiketCalonA -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#ETiketCalonA">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#ETiket"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#ETiketCalonB -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#ETiketCalonB">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#ETiket"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Guide1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Guide1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide"/>
+        <aturan-pendakian-rinjani:bekerjaPada rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#TO1"/>
+        <aturan-pendakian-rinjani:bebanKg rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</aturan-pendakian-rinjani:bebanKg>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Guide2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Guide2">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide"/>
+        <aturan-pendakian-rinjani:memilikiAsuransi rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#IzinOrangTua1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#IzinOrangTua1"/>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Kelompok1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Kelompok1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Kelompok"/>
+        <aturan-pendakian-rinjani:beranggota rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki8"/>
+        <aturan-pendakian-rinjani:beranggota rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki9"/>
+        <aturan-pendakian-rinjani:beranggota rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PendakiE"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#KelompokC -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#KelompokC">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Kelompok"/>
+        <aturan-pendakian-rinjani:beranggota rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PendakiC"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+        <aturan-pendakian-rinjani:nomorAturan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27</aturan-pendakian-rinjani:nomorAturan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran2">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+        <aturan-pendakian-rinjani:nomorAturan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28</aturan-pendakian-rinjani:nomorAturan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran3">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+        <aturan-pendakian-rinjani:nomorAturan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29</aturan-pendakian-rinjani:nomorAturan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran4 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran4">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+        <aturan-pendakian-rinjani:nomorAturan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25</aturan-pendakian-rinjani:nomorAturan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran5 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran5">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pelanggaran"/>
+        <aturan-pendakian-rinjani:nomorAturan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">26</aturan-pendakian-rinjani:nomorAturan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:didampingiOleh rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki10 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki10">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:usia rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</aturan-pendakian-rinjani:usia>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki11 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki11">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki2">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:didampingiOleh rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki3">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:didampingiOleh rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki4 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki4">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:didampingiOleh rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki5 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki5">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:didampingiOleh rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Guide1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki6 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki6">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:memilikiAsuransi rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiPremium1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki7 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki7">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:memilikiAsuransi rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#AsuransiStandar1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki8 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki8">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PendakiBerpengalaman"/>
+        <aturan-pendakian-rinjani:usia rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</aturan-pendakian-rinjani:usia>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Pendaki9 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Pendaki9">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiC -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiC">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiD -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiD">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PendakiMancanegara"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiE -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiE">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:didampingiOleh rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki8"/>
+        <aturan-pendakian-rinjani:izinOrangTuaDiserahkan rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:izinOrangTuaDiserahkan>
+        <aturan-pendakian-rinjani:usia rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</aturan-pendakian-rinjani:usia>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiF -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiF">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:durasiHariOvertime rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</aturan-pendakian-rinjani:durasiHariOvertime>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiG -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiG">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:durasiHariOvertime rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</aturan-pendakian-rinjani:durasiHariOvertime>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiH -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiH">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:jalurSesuaiETiket rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:jalurSesuaiETiket>
+        <aturan-pendakian-rinjani:pemberitahuanBersyaratDipenuhi rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:pemberitahuanBersyaratDipenuhi>
+        <aturan-pendakian-rinjani:pendakianKhusus rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:pendakianKhusus>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiI -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiI">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:checkOutDilakukan rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:checkOutDilakukan>
+        <aturan-pendakian-rinjani:durasiSesuaiTiket rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:durasiSesuaiTiket>
+        <aturan-pendakian-rinjani:packOutDilakukan rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</aturan-pendakian-rinjani:packOutDilakukan>
+        <aturan-pendakian-rinjani:sampahPilahanDiserahkan rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</aturan-pendakian-rinjani:sampahPilahanDiserahkan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PendakiJ -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PendakiJ">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#Pendaki"/>
+        <aturan-pendakian-rinjani:dibatalkanMendakiKarena rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PenutupanInsidental"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#Penyedia1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#Penyedia1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#PenyediaMakananMinuman"/>
+        <aturan-pendakian-rinjani:persenProdukLokal rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</aturan-pendakian-rinjani:persenProdukLokal>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/k05/aturan-pendakian-rinjani#TO1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/k05/aturan-pendakian-rinjani#TO1">
+        <rdf:type rdf:resource="http://example.org/k05/aturan-pendakian-rinjani#TrekkingOrganizer"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,170 @@
+{
+  "CQ01": {
+    "individu": "calon_a",
+    "kelas": "pendaki_diizinkan_mendaki",
+    "hasil": true,
+    "bukti": "bukti(r05,pendaki_diizinkan_mendaki(calon_a),[bukti(r03,pendaki_check_in_lengkap(calon_a),[fakta(pendaki(calon_a)),bukti(r02,memiliki_e_tiket(calon_a,etiket(calon_a)),[bukti(r02,pendaki_berbayar(calon_a),[bukti(r01,pendaki_siap_bayar(calon_a),[fakta(pendaki(calon_a)),fakta(triple(calon_a,kuota_tersedia,true)),fakta(triple(calon_a,data_booking_terisi,true)),fakta(triple(calon_a,informed_consent_terisi,true)),fakta(triple(calon_a,data_asuransi_terisi,true))]),fakta(triple(calon_a,pembayaran_terkonfirmasi,true))])]),bukti(r02,e_tiket(etiket(calon_a)),[bukti(r02,pendaki_berbayar(calon_a),[bukti(r01,pendaki_siap_bayar(calon_a),[fakta(pendaki(calon_a)),fakta(triple(calon_a,kuota_tersedia,true)),fakta(triple(calon_a,data_booking_terisi,true)),fakta(triple(calon_a,informed_consent_terisi,true)),fakta(triple(calon_a,data_asuransi_terisi,true))]),fakta(triple(calon_a,pembayaran_terkonfirmasi,true))])]),fakta(triple(calon_a,identitas_berlaku,true)),fakta(triple(calon_a,surat_sehat_h_min_1,true))]),bukti(r04,pendaki_pack_in(calon_a),[bukti(r14,pendaki_kemasan_sesuai(calon_a),[fakta(pendaki(calon_a)),fakta(triple(calon_a,wadah_guna_ulang,true)),fakta(triple(calon_a,barang_kemasan_terlarang,false))]),fakta(triple(calon_a,perlengkapan_sesuai_checklist,true))]),fakta(triple(calon_a,check_in_terverifikasi,true)),fakta(triple(calon_a,safety_briefing_diikuti,true))])",
+    "alasan": null,
+    "galat": null
+  },
+  "CQ02": {
+    "individu": "calon_b",
+    "kelas": "pendaki_diizinkan_mendaki",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r05,pendaki_check_in_lengkap(calon_b))]",
+    "galat": null
+  },
+  "CQ03": {
+    "individu": "kelompok_c",
+    "kelas": "kelompok_valid",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r06,1>=2)]",
+    "galat": null
+  },
+  "CQ04": {
+    "individu": "pendaki_d",
+    "kelas": "pendaki_mancanegara_registrasi_sesuai",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r07,pendaki_mancanegara_ber_t_o(pendaki_d))]",
+    "galat": null
+  },
+  "CQ05": {
+    "individu": "guide1",
+    "kelas": "rasio_guide_sesuai",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r08,sebelum_ketentuan_2026(date(2026,2,15))),gagal(r08,5=<4)]",
+    "galat": null
+  },
+  "CQ06": {
+    "individu": "pendaki6",
+    "kelas": "asuransi_pendaki_sesuai",
+    "hasil": true,
+    "bukti": "bukti(r09,asuransi_pendaki_sesuai(pendaki6),[fakta(pendaki(pendaki6)),fakta(triple(pendaki6,memiliki_asuransi,asuransi_premium1)),fakta(asuransi_premium(asuransi_premium1))])",
+    "alasan": null,
+    "galat": null
+  },
+  "CQ07": {
+    "individu": "pendaki_e",
+    "kelas": "pendaki_anak_memenuhi_syarat",
+    "hasil": true,
+    "bukti": "bukti(r10,pendaki_anak_memenuhi_syarat(pendaki_e),[bukti(r10,pendaki_anak(pendaki_e),[fakta(pendaki(pendaki_e)),fakta(triple(pendaki_e,usia,16)),fakta(16<17)]),bukti(inv_didampingi_oleh,didampingi_oleh(pendaki_e,pendaki8),[fakta(triple(pendaki_e,didampingi_oleh,pendaki8))]),fakta(pendaki_berpengalaman(pendaki8)),fakta(triple(pendaki8,usia,20)),fakta(20>17),fakta(triple(pendaki_e,izin_orang_tua_diserahkan,true))])",
+    "alasan": null,
+    "galat": null
+  },
+  "CQ08": {
+    "individu": "pendaki10",
+    "kelas": "pendaki_anak_memenuhi_syarat",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r10,didampingi_oleh(pendaki10,_1432)),gagal(r10,didampingi_oleh(pendaki10,_1450))]",
+    "galat": null
+  },
+  "CQ09": {
+    "individu": "pelaku1",
+    "kelas": "pelaku_akumulasi_sedang",
+    "hasil": true,
+    "bukti": "bukti(r18,pelaku_akumulasi_sedang(pelaku1),[fakta(jumlah_kejadian(pelaku1,ringan,3)),fakta(3>=3),tidak(pelaku_akumulasi_berat(pelaku1))])",
+    "alasan": null,
+    "galat": null
+  },
+  "CQ10": {
+    "individu": "pelaku2",
+    "kelas": "pelaku_akumulasi_berat",
+    "hasil": true,
+    "bukti": "bukti(r19,pelaku_akumulasi_berat(pelaku2),[fakta(jumlah_sedang_efektif(pelaku2,2)),fakta(2>=2)])",
+    "alasan": null,
+    "galat": null
+  },
+  "CQ11": {
+    "individu": "pendaki_f",
+    "kelas": "pendaki_overtime_auto_blacklist",
+    "hasil": true,
+    "bukti": "bukti(r20,pendaki_overtime_auto_blacklist(pendaki_f),[bukti(r20,pendaki_overtime_wajib_lapor_dan_denda(pendaki_f),[fakta(pendaki(pendaki_f)),fakta(triple(pendaki_f,durasi_hari_overtime,4)),fakta(4>=1),tidak(pendaki_overtime_dikecualikan(pendaki_f))]),fakta(triple(pendaki_f,durasi_hari_overtime,4)),fakta(4>3)])",
+    "alasan": null,
+    "galat": null
+  },
+  "CQ12": {
+    "individu": "pendaki_g",
+    "kelas": "pendaki_overtime_wajib_lapor_dan_denda",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r20,\\+pendaki_overtime_dikecualikan(pendaki_g))]",
+    "galat": null
+  },
+  "CQ13": {
+    "individu": "pendaki_h",
+    "kelas": "pendaki_jalur_sesuai",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r11,triple(pendaki_h,jalur_sesuai_e_tiket,true)),gagal(r11,triple(pendaki_h,pendakian_khusus,true))]",
+    "galat": null
+  },
+  "CQ14": {
+    "individu": "pendaki_i",
+    "kelas": "pendaki_check_out_lengkap",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r13,triple(pendaki_i,sampah_pilahan_diserahkan,true))]",
+    "galat": null
+  },
+  "CQ15": {
+    "individu": "penyedia1",
+    "kelas": "penyedia_memenuhi_ambang",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r16,10>=25)]",
+    "galat": null
+  },
+  "CQ16": {
+    "individu": "aktivitas_memancing1",
+    "kelas": "aktivitas_pada_satwa_terlarang",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r15,triple(aktivitas_memancing1,tindakan_satwa_umum,true))]",
+    "galat": null
+  },
+  "CQ17": {
+    "individu": "pendaki_j",
+    "kelas": "pendaki_mendapat_refund",
+    "hasil": true,
+    "bukti": "bukti(r22,pendaki_mendapat_refund(pendaki_j),[fakta(pendaki(pendaki_j)),fakta(triple(pendaki_j,dibatalkan_mendaki_karena,penutupan_insidental1)),fakta(penutupan_insidental(penutupan_insidental1))])",
+    "alasan": null,
+    "galat": null
+  },
+  "P01": {
+    "individu": "calon_b",
+    "kelas": "pendaki_check_in_lengkap",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r03,triple(calon_b,surat_sehat_h_min_1,true))]",
+    "galat": null
+  },
+  "P02": {
+    "individu": "guide1",
+    "kelas": "rasio_guide_sesuai",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r08,sebelum_ketentuan_2026(date(2026,2,15))),gagal(r08,5=<4)]",
+    "galat": null
+  },
+  "P03": {
+    "individu": "penyedia1",
+    "kelas": "penyedia_memenuhi_ambang",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r16,10>=25)]",
+    "galat": null
+  },
+  "P04": {
+    "individu": "pendaki10",
+    "kelas": "pendaki_anak_memenuhi_syarat",
+    "hasil": false,
+    "bukti": null,
+    "alasan": "[gagal(r10,didampingi_oleh(pendaki10,_1432)),gagal(r10,didampingi_oleh(pendaki10,_1450))]",
+    "galat": null
+  }
+}
