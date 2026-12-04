@@ -26,3 +26,4 @@ NEO4J_PASSWORD = os.environ.get("NEO4J_PASSWORD", "neo4j")
 NEO4J_AKTIF = os.environ.get("NEO4J_AKTIF", "0") == "1"
 
 PATH_HASIL_NEUROSIMBOLIK = ROOT / "eval" / "hasil_neurosimbolik.json"
+PATH_HASIL_FAITHFULNESS = ROOT / "eval" / "hasil_faithfulness.json"
