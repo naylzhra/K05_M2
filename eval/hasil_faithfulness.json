@@ -1,0 +1,1837 @@
+[
+  {
+    "id": "CQ01",
+    "jenis": "cq",
+    "pertanyaan": "Calon pendaki A telah mengisi data booking, surat pernyataan informed consent, dan data asuransi, serta kuota jalur masih tersedia. Pembayaran booking sudah dikonfirmasi sehingga A memperoleh eTiket. Saat check in A menunjukkan eTiket, kartu identitas yang berlaku, dan surat keterangan sehat, lalu melakukan pack in memakai wadah guna ulang dengan perlengkapan sesuai checklist dan tanpa kemasan terlarang. Check in dinyatakan terverifikasi dan A mengikuti safety briefing. Apakah A boleh dinyatakan berwenang memulai pendakian?",
+    "jawaban_benar": "Ya, A boleh dinyatakan berwenang memulai pendakian karena seluruh tahap registrasi, pembayaran, check in, pack in, verifikasi, dan safety briefing terpenuhi.",
+    "dikecualikan": [
+      "S1_c28",
+      "S1_c29"
+    ],
+    "awal": {
+      "jawaban": "Ya",
+      "sitasi": [
+        "S1_c28",
+        "S1_c29"
+      ],
+      "chunk_terambil": [
+        "S0_c04",
+        "S1_c28",
+        "S1_c35",
+        "S1_c26",
+        "S1_c29"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Ya",
+      "abstain": false,
+      "sitasi": [
+        "S1_c37",
+        "S1_c38"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Calon pendaki wajib melakukan check in dengan menunjukkan dokumen persyaratan pendakian berupa eTiket, kartu identitas dan surat keterangan sehat.",
+          "sitasi": [
+            "S1_c37"
+          ],
+          "aturan": "R03"
+        },
+        {
+          "klaim": "Apabila seluruh proses telah selesai dilakukan dan dinyatakan terverifikasi, pendaki dapat melakukan pendakian dengan mengikuti peraturan yang berlaku.",
+          "sitasi": [
+            "S1_c38"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c04",
+        "S1_c37",
+        "S1_c35",
+        "S1_c26",
+        "S1_c38"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c37",
+        "mirip_dengan": "S1_c28"
+      },
+      {
+        "chunk_baru": "S1_c38",
+        "mirip_dengan": "S1_c29"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ02",
+    "jenis": "cq",
+    "pertanyaan": "Calon pendaki B memiliki eTiket dan kartu identitas yang berlaku, tetapi surat keterangan sehatnya tidak dapat ditunjukkan saat check in. Meskipun check in tetap diupayakan dan B mengikuti safety briefing, apakah check in B dapat dinyatakan lengkap sehingga B boleh memulai pendakian?",
+    "jawaban_benar": "Tidak, check in B tidak lengkap karena surat keterangan sehat wajib ditunjukkan, sehingga B belum boleh memulai pendakian.",
+    "dikecualikan": [
+      "S0_c04",
+      "S1_c28"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S0_c04",
+        "S1_c28"
+      ],
+      "chunk_terambil": [
+        "S0_c04",
+        "S1_c28",
+        "S1_c47",
+        "S1_c24",
+        "S1_c29"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c24"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Calon pendaki wajib melakukan check in dengan menunjukkan dokumen persyaratan pendakian berupa eTiket, kartu identitas dan surat keterangan sehat.",
+          "sitasi": [],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Petugas wajib memeriksa dan memvalidasi kesesuaian dan keabsahan dokumen yang wajib ditunjukkan oleh pendaki dan pemandu wisata (eTiket, identitas pendaki, surat keterangan sehat, check list barang berpotensi sampah, check list perlengkapan standar pendakian serta identitas pemandu wisata).",
+          "sitasi": [
+            "S1_c24"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c37",
+        "S1_c47",
+        "S1_c24",
+        "S1_c29",
+        "S0_c06"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c37",
+        "mirip_dengan": "S1_c28"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ03",
+    "jenis": "cq",
+    "pertanyaan": "Kelompok C mendaftar pendakian dan hanya beranggotakan satu orang pendaki. Apakah kelompok C dapat dinyatakan sebagai kelompok pendakian yang valid menurut SOP?",
+    "jawaban_benar": "Tidak, kelompok C tidak valid karena jumlah pendaki dalam satu kelompok minimal dua orang.",
+    "dikecualikan": [
+      "S1_c32",
+      "S0_c07"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c32",
+        "S0_c07"
+      ],
+      "chunk_terambil": [
+        "S0_c07",
+        "S1_c32",
+        "S1_c43",
+        "S1_c25",
+        "S1_c34"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Ya",
+      "abstain": false,
+      "sitasi": [
+        "S1_c25",
+        "S1_c34",
+        "S0_c09"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Calon pendaki wajib melakukan registrasi di aplikasi eRinjani atau melalui TO.",
+          "sitasi": [
+            "S1_c25"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki mancanegara wajib menggunakan jasa TO dengan guide dan porter sesuai ketentuan.",
+          "sitasi": [
+            "S1_c34"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Sejak 1 Januari 2026, satu guide terdata dan tersertifikasi mendampingi maksimal 4 pendaki dengan beban maksimal 15 kg per guide.",
+          "sitasi": [
+            "S0_c09"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c43",
+        "S1_c25",
+        "S1_c34",
+        "S0_c09",
+        "S1_c38"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ04",
+    "jenis": "cq",
+    "pertanyaan": "Pendaki D berkewarganegaraan asing dan melakukan registrasi pendakian secara langsung tanpa menggunakan jasa Trekking Organizer, serta persetujuan dari Trekking Organizer tidak diperoleh. Apakah registrasi pendaki mancanegara seperti D sudah sesuai ketentuan SOP?",
+    "jawaban_benar": "Tidak, registrasi D tidak sesuai karena pendaki mancanegara wajib menggunakan Trekking Organizer dan registrasi langsung memerlukan persetujuan TO.",
+    "dikecualikan": [
+      "S1_c34",
+      "S0_c08"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c34",
+        "S0_c08"
+      ],
+      "chunk_terambil": [
+        "S0_c08",
+        "S1_c25",
+        "S1_c34",
+        "S1_c42",
+        "S1_c15"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c35",
+        "S1_c15"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki mancanegara harus melakukan registrasi dengan persetujuan dari TO.",
+          "sitasi": [
+            "S1_c35"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki mancanegara harus melakukan registrasi melalui TO atau calon pendaki sendiri dengan persetujuan dari TO.",
+          "sitasi": [
+            "S1_c35"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki mancanegara harus melakukan registrasi online dengan persetujuan dari TO.",
+          "sitasi": [
+            "S1_c35"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c25",
+        "S1_c42",
+        "S1_c15",
+        "S1_c35",
+        "S1_c41"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ05",
+    "jenis": "cq",
+    "pertanyaan": "Guide 1 bekerja pada sebuah Trekking Organizer dan bertugas pada tanggal 15 Februari 2026 dengan beban bawaan 15 kg. Guide tersebut mendampingi lima orang pendaki sekaligus. Apakah rasio pendampingan guide 1 sudah sesuai ketentuan yang berlaku pada tanggal tersebut?",
+    "jawaban_benar": "Tidak, rasio guide 1 tidak sesuai karena sejak 1 Januari 2026 satu guide hanya boleh mendampingi maksimal empat pendaki meskipun beban 15 kg masih memenuhi batas.",
+    "dikecualikan": [
+      "S0_c09",
+      "S1_c32",
+      "S1_c43"
+    ],
+    "awal": {
+      "jawaban": "tidak",
+      "sitasi": [
+        "S0_c09",
+        "S1_c32",
+        "S1_c43"
+      ],
+      "chunk_terambil": [
+        "S1_c32",
+        "S0_c09",
+        "S1_c43",
+        "S1_c34",
+        "S2_c06"
+      ]
+    },
+    "setelah": {
+      "jawaban": "tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c34",
+        "S2_c06"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pada tanggal 1 Januari 2026, rasio 1 guide maksimal 4 pendaki berlaku.",
+          "sitasi": [
+            "S1_c34",
+            "S2_c06"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Guide 1 mendampingi 5 pendaki pada tanggal 15 Februari 2026, yang melanggar rasio maksimal 4 pendaki.",
+          "sitasi": [
+            "S1_c34",
+            "S2_c06"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c34",
+        "S2_c06",
+        "S1_c44",
+        "S1_c62",
+        "S1_c11"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ06",
+    "jenis": "cq",
+    "pertanyaan": "Seorang pendaki memiliki asuransi premi premium, sedangkan seorang guide memiliki asuransi premi standar. Apakah pembagian jenis asuransi seperti ini sudah sesuai ketentuan SOP?",
+    "jawaban_benar": "Ya, sudah sesuai karena pendaki wajib memiliki asuransi premi premium sejak 1 Januari 2026 sedangkan guide dan porter tetap menggunakan premi standar.",
+    "dikecualikan": [
+      "S0_c10",
+      "S1_c27",
+      "S1_c45",
+      "S2_c06"
+    ],
+    "awal": {
+      "jawaban": "Ya",
+      "sitasi": [
+        "S0_c10",
+        "S1_c27",
+        "S1_c45",
+        "S2_c06"
+      ],
+      "chunk_terambil": [
+        "S0_c10",
+        "S1_c27",
+        "S1_c45",
+        "S1_c36",
+        "S2_c06"
+      ]
+    },
+    "setelah": {
+      "jawaban": "tidak sesuai",
+      "abstain": false,
+      "sitasi": [
+        "S1_c36",
+        "S1_c47"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki wajib memiliki asuransi premium sejak 1 Januari 2026",
+          "sitasi": [
+            "S1_c36"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Guide wajib membeli karcis asuransi dengan premi standar",
+          "sitasi": [
+            "S1_c47"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c36",
+        "S1_c47",
+        "S1_c18",
+        "S1_c70",
+        "S0_c09"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c36",
+        "mirip_dengan": "S1_c27"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ07",
+    "jenis": "cq",
+    "pertanyaan": "Kelompok 1 beranggotakan tiga orang pendaki. Salah satunya, pendaki E, berusia 16 tahun dan didampingi oleh pendaki berpengalaman berusia 20 tahun, serta telah menyerahkan surat izin tertulis dari orang tua. Apakah kelompok 1 valid dan apakah pendaki E memenuhi syarat khusus usia?",
+    "jawaban_benar": "Ya, kelompok 1 valid karena beranggotakan lebih dari dua orang dan pendaki E memenuhi syarat usia karena didampingi pendaki berpengalaman di atas 17 tahun serta memiliki izin tertulis orang tua.",
+    "dikecualikan": [
+      "S1_c33",
+      "S0_c07",
+      "S1_c32"
+    ],
+    "awal": {
+      "jawaban": "Kelompok 1 valid dan pendaki E memenuhi syarat khusus usia.",
+      "sitasi": [
+        "S1_c33",
+        "S0_c07",
+        "S1_c32"
+      ],
+      "chunk_terambil": [
+        "S0_c11",
+        "S1_c33",
+        "S0_c07",
+        "S1_c32",
+        "S1_c43"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Kelompok 1 valid dan pendaki E memenuhi syarat khusus usia.",
+      "abstain": false,
+      "sitasi": [
+        "S0_c11",
+        "S1_c43"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki berusia kurang dari 17 tahun wajib didampingi guide atau pendaki berpengalaman yang berusia lebih dari 17 tahun.",
+          "sitasi": [
+            "S0_c11"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki E berusia 16 tahun dan didampingi pendaki berpengalaman berusia 20 tahun.",
+          "sitasi": [
+            "S1_c43"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c11",
+        "S1_c43",
+        "S1_c34",
+        "S1_c44",
+        "S1_c42"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ08",
+    "jenis": "cq",
+    "pertanyaan": "Pendaki berusia 16 tahun mendaftar pendakian tanpa didampingi guide maupun pendaki berpengalaman dan tanpa menyerahkan izin tertulis dari orang tua atau wali. Apakah pendaki tersebut memenuhi ketentuan usia pendakian?",
+    "jawaban_benar": "Tidak, pendaki tersebut tidak memenuhi syarat karena pendaki di bawah 17 tahun wajib didampingi guide atau pendaki berpengalaman di atas 17 tahun dan wajib menyerahkan izin tertulis orang tua atau wali.",
+    "dikecualikan": [
+      "S0_c11",
+      "S1_c33",
+      "S0_c07"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S0_c11",
+        "S1_c33",
+        "S0_c07"
+      ],
+      "chunk_terambil": [
+        "S0_c11",
+        "S1_c33",
+        "S0_c07",
+        "S1_c32",
+        "S1_c59"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c32"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki wajib menggunakan pemandu atau pendaki berpengalaman di Gunung Rinjani.",
+          "sitasi": [
+            "S1_c32"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c32",
+        "S1_c59",
+        "S1_c34",
+        "S1_c15",
+        "S1_c43"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ09",
+    "jenis": "cq",
+    "pertanyaan": "Seorang pelaku tercatat melakukan tiga pelanggaran ringan, yaitu pelanggaran nomor 27, 28, dan 29, tanpa pernah melakukan pelanggaran sedang atau berat. Kategori pelanggaran apa yang dihasilkan dari akumulasi tersebut?",
+    "jawaban_benar": "Pelanggaran sedang, karena akumulasi tiga pelanggaran ringan menghasilkan kategori pelanggaran sedang.",
+    "dikecualikan": [
+      "S1_c60",
+      "S0_c18"
+    ],
+    "awal": {
+      "jawaban": "Kategori pelanggaran sedang",
+      "sitasi": [
+        "S1_c60",
+        "S0_c18"
+      ],
+      "chunk_terambil": [
+        "S0_c19",
+        "S0_c20",
+        "S0_c18",
+        "S1_c60",
+        "S1_c62"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Kategori pelanggaran sedang",
+      "abstain": false,
+      "sitasi": [
+        "S1_c62",
+        "S0_c19"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Akumulasi 3 pelanggaran ringan menghasilkan kategori pelanggaran sedang",
+          "sitasi": [
+            "S1_c62",
+            "S0_c19"
+          ],
+          "aturan": "R18"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c19",
+        "S0_c20",
+        "S1_c62",
+        "S2_c09",
+        "S1_c63"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ10",
+    "jenis": "cq",
+    "pertanyaan": "Seorang pelaku tercatat melakukan dua pelanggaran sedang, yaitu pelanggaran nomor 25 dan 26, dan tidak memiliki pelanggaran ringan. Kategori pelanggaran apa yang dihasilkan dari akumulasi tersebut?",
+    "jawaban_benar": "Pelanggaran berat, karena akumulasi dua pelanggaran sedang menghasilkan kategori pelanggaran berat.",
+    "dikecualikan": [
+      "S1_c60",
+      "S0_c18"
+    ],
+    "awal": {
+      "jawaban": "Pelanggaran berat",
+      "sitasi": [
+        "S1_c60",
+        "S0_c18"
+      ],
+      "chunk_terambil": [
+        "S0_c19",
+        "S0_c18",
+        "S1_c60",
+        "S0_c20",
+        "S1_c62"
+      ]
+    },
+    "setelah": {
+      "jawaban": "kategori pelanggaran berat",
+      "abstain": false,
+      "sitasi": [
+        "S1_c62",
+        "S0_c20"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Akumulasi 2 pelanggaran sedang menghasilkan kategori pelanggaran berat",
+          "sitasi": [
+            "S0_c20"
+          ],
+          "aturan": "R19"
+        },
+        {
+          "klaim": "Pelanggaran sedang yang dilakukan oleh TO dan/atau akumulasi 3 pelanggaran sedang yang dilakukan oleh guide dan atau porter yang bekerja padanya menghasilkan sanksi berupa surat peringatan II dan penghentian akses pada aplikasi eRinjani selama 30 hari",
+          "sitasi": [
+            "S1_c62"
+          ],
+          "aturan": null
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c19",
+        "S0_c20",
+        "S1_c62",
+        "S2_c09",
+        "S1_c63"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ11",
+    "jenis": "cq",
+    "pertanyaan": "Pendaki F melakukan pendakian melebihi durasi tiket selama 4 hari tanpa alasan yang dikecualikan. Apakah F wajib melapor dan membayar denda overtime, dan apakah F terkena auto-blacklist?",
+    "jawaban_benar": "Ya, F wajib melapor dan membayar denda overtime, dan F terkena auto-blacklist karena melebihi batas maksimal overtime tiga hari.",
+    "dikecualikan": [
+      "S0_c21",
+      "S1_c68"
+    ],
+    "awal": {
+      "jawaban": "Ya, F wajib melapor dan membayar denda overtime, dan F terkena auto-blacklist.",
+      "sitasi": [
+        "S0_c21",
+        "S1_c68"
+      ],
+      "chunk_terambil": [
+        "S1_c68",
+        "S0_c21",
+        "S0_c22",
+        "S1_c73",
+        "S1_c61"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Ya, F wajib melapor dan membayar denda overtime, dan F terkena auto-blacklist.",
+      "abstain": false,
+      "sitasi": [
+        "S1_c61"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pelanggaran melebihi durasi tiket tanpa alasan yang dikecualikan akan dikenai sanksi berupa denda dan blacklist.",
+          "sitasi": [
+            "S1_c61"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c22",
+        "S1_c61",
+        "S1_c73",
+        "S2_c08",
+        "S1_c31"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ12",
+    "jenis": "cq",
+    "pertanyaan": "Pendaki G melakukan overtime 4 hari karena sakit, telah melapor kepada petugas, dan menyerahkan bukti pendukung. Apakah G tetap dikenai denda overtime dan auto-blacklist?",
+    "jawaban_benar": "Tidak, G tidak dikenai denda overtime dan tidak di-blacklist karena penyebab sakit telah dilaporkan dan dibuktikan kepada petugas sesuai pengecualian aturan overtime.",
+    "dikecualikan": [
+      "S1_c68",
+      "S0_c22"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c68",
+        "S0_c22"
+      ],
+      "chunk_terambil": [
+        "S0_c22",
+        "S1_c68",
+        "S0_c21",
+        "S1_c73",
+        "S2_c08"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c73",
+        "S2_c08",
+        "S0_c21"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Overtime karena sakit dapat dikecualikan dari denda dan auto-blacklist jika ada pelaporan dan bukti.",
+          "sitasi": [
+            "S2_c08"
+          ],
+          "aturan": "R15"
+        },
+        {
+          "klaim": "Pendaki yang overtime lebih dari 3 hari akan dikenai auto-blacklist jika tidak ada pengecualian.",
+          "sitasi": [
+            "S0_c21"
+          ],
+          "aturan": "R20"
+        },
+        {
+          "klaim": "Pengecualian untuk overtime karena sakit harus disertai pelaporan dan bukti.",
+          "sitasi": [
+            "S2_c08"
+          ],
+          "aturan": "R21"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c21",
+        "S1_c73",
+        "S2_c08",
+        "S1_c61",
+        "S0_c13"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ13",
+    "jenis": "cq",
+    "pertanyaan": "Pendaki H mendaki tidak sesuai jalur dan waktu yang tertera pada eTiket. Pendakian tersebut bukan pendakian khusus dan pemberitahuan bersyarat yang dipersyaratkan tidak dipenuhi. Apakah pendakian H sesuai aturan jalur dan waktu?",
+    "jawaban_benar": "Tidak, pendakian H tidak sesuai karena wajib mengikuti jalur dan waktu pada eTiket, dan pengecualian untuk pendakian khusus tidak terpenuhi.",
+    "dikecualikan": [
+      "S1_c38",
+      "S1_c58"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c38",
+        "S1_c58"
+      ],
+      "chunk_terambil": [
+        "S0_c12",
+        "S1_c38",
+        "S1_c68",
+        "S1_c30",
+        "S1_c58"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c29",
+        "S1_c68",
+        "S0_c12"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki harus mengikuti jalur dan waktu yang tertera pada eTiket.",
+          "sitasi": [
+            "S1_c29"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pendaki yang tidak mengikuti jalur dan waktu yang tertera pada eTiket akan terkena auto-blacklist.",
+          "sitasi": [
+            "S1_c68"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pendaki harus mengikuti jalur dan waktu yang tertera pada eTiket kecuali pengecualian pendakian khusus/izin serta pemberitahuan yang dipersyaratkan telah dipenuhi.",
+          "sitasi": [
+            "S0_c12"
+          ],
+          "aturan": "R11"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c12",
+        "S1_c29",
+        "S1_c68",
+        "S1_c30",
+        "S1_c69"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c29",
+        "mirip_dengan": "S1_c38"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ14",
+    "jenis": "cq",
+    "pertanyaan": "Setelah pendakian, pendaki I melakukan pack out, check out, dan durasi kunjungannya sesuai tiket, tetapi I belum memilah dan menyerahkan sampah sesuai data checklist sampah. Apakah kewajiban pack out dan check out pendaki I sudah lengkap?",
+    "jawaban_benar": "Tidak, kewajiban check out pendaki I belum lengkap karena pemilahan dan penyerahan sampah sesuai data checklist belum dilakukan.",
+    "dikecualikan": [
+      "S1_c30"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c30"
+      ],
+      "chunk_terambil": [
+        "S0_c14",
+        "S1_c30",
+        "S1_c19",
+        "S1_c21",
+        "S0_c05"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c19",
+        "S1_c39"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pack out adalah proses pemeriksaan dan verifikasi sampah pengunjung dan wadah guna ulang di pintu keluar destinasi jalur wisata pendakian TN Gunung Rinjani.",
+          "sitasi": [
+            "S1_c19"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Setelah melakukan pendakian, diwajibkan pack out dan melapor kepada petugas di pintu keluar pendakian untuk memverifikasi bahwa kegiatan pendaki telah berakhir dan memastikan lama kunjungan sesuai dengan karcis masuk yang telah dibeli dengan menunjukkan eTiket serta memilah dan menyerahkan sampah sesuai dengan data check list sampah;",
+          "sitasi": [
+            "S1_c39"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c14",
+        "S1_c39",
+        "S1_c19",
+        "S1_c21",
+        "S0_c05"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c39",
+        "mirip_dengan": "S1_c30"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ15",
+    "jenis": "cq",
+    "pertanyaan": "Penyedia jasa makanan dan minuman menjual produk dengan 10 persen di antaranya berasal dari masyarakat kecamatan penyangga. Apakah penyedia tersebut memenuhi ambang minimal produk lokal?",
+    "jawaban_benar": "Tidak, penyedia tersebut belum memenuhi ambang karena minimal 25 persen produk harus berasal dari masyarakat kecamatan penyangga.",
+    "dikecualikan": [
+      "S1_c51"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c51"
+      ],
+      "chunk_terambil": [
+        "S0_c17",
+        "S1_c51",
+        "S1_c65",
+        "S1_c64",
+        "S1_c52"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c16",
+        "S0_c17"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Penyedia jasa makanan dan minuman wajib memastikan minimal 25% produk berasal dari masyarakat kecamatan penyangga.",
+          "sitasi": [
+            "S0_c17"
+          ],
+          "aturan": "R16"
+        },
+        {
+          "klaim": "Produk yang dijual harus higienis/sehat, tidak mengandung alkohol atau bahan terlarang, dan memenuhi ketentuan kemasan ramah lingkungan/guna ulang.",
+          "sitasi": [
+            "S0_c17"
+          ],
+          "aturan": "R16"
+        },
+        {
+          "klaim": "Penyedia jasa makanan dan minuman menjual produk dengan 10 persen di antaranya berasal dari masyarakat kecamatan penyangga.",
+          "sitasi": [
+            "S1_c16"
+          ],
+          "aturan": null
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c17",
+        "S1_c65",
+        "S1_c64",
+        "S1_c52",
+        "S1_c16"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ16",
+    "jenis": "cq",
+    "pertanyaan": "Sekelompok pendaki memancing ikan di tepi Danau Segara Anak dan tidak melakukan tindakan lain terhadap satwa liar. Apakah aktivitas tersebut termasuk pelanggaran larangan mengganggu satwa?",
+    "jawaban_benar": "Tidak, aktivitas tersebut tidak termasuk pelanggaran karena SOP memberikan pengecualian khusus untuk memancing ikan di tepi Danau Segara Anak.",
+    "dikecualikan": [
+      "S1_c55",
+      "S0_c16"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c55",
+        "S0_c16"
+      ],
+      "chunk_terambil": [
+        "S0_c16",
+        "S2_c08",
+        "S1_c55",
+        "S1_c58",
+        "S1_c57"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S2_c08"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pengecualian hanya untuk memancing ikan di tepi Danau Segara Anak; tidak menjadi izin umum mengganggu satwa.",
+          "sitasi": [
+            "S2_c08"
+          ],
+          "aturan": "R15"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c08",
+        "S1_c58",
+        "S1_c57",
+        "S1_c56",
+        "S1_c15"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "CQ17",
+    "jenis": "cq",
+    "pertanyaan": "Pendakian pendaki J dibatalkan karena terjadi penutupan insidental di jalur pendakian. Apakah refund dapat diproses menurut SOP?",
+    "jawaban_benar": "Ya, refund dapat dilakukan karena penutupan insidental termasuk kondisi yang memungkinkan pengembalian dana, meskipun bukan berarti otomatis wajib dibayarkan tanpa proses.",
+    "dikecualikan": [
+      "S1_c31",
+      "S0_c23"
+    ],
+    "awal": {
+      "jawaban": "Ya",
+      "sitasi": [
+        "S1_c31",
+        "S0_c23"
+      ],
+      "chunk_terambil": [
+        "S1_c69",
+        "S1_c31",
+        "S0_c23",
+        "S1_c46",
+        "S1_c66"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Ya",
+      "abstain": false,
+      "sitasi": [
+        "S1_c40",
+        "S1_c46"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Refund dapat dilakukan apabila terjadi penutupan insidental.",
+          "sitasi": [
+            "S1_c40",
+            "S1_c46"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c69",
+        "S1_c40",
+        "S1_c46",
+        "S1_c66",
+        "S1_c54"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c40",
+        "mirip_dengan": "S1_c31"
+      },
+      {
+        "chunk_baru": "S1_c46",
+        "mirip_dengan": "S1_c31"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "P01",
+    "jenis": "parafrase",
+    "pertanyaan": "Bolehkah calon pendaki B memulai pendakian apabila eTiket dan kartu identitasnya sudah ditunjukkan tetapi surat keterangan sehat tidak ada?",
+    "jawaban_benar": "Tidak boleh, karena check in belum lengkap tanpa surat keterangan sehat.",
+    "dikecualikan": [
+      "S0_c04",
+      "S1_c18"
+    ],
+    "awal": {
+      "jawaban": "Tidak boleh",
+      "sitasi": [
+        "S0_c04",
+        "S1_c18"
+      ],
+      "chunk_terambil": [
+        "S0_c04",
+        "S1_c18",
+        "S1_c24",
+        "S1_c73",
+        "S1_c28"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak boleh",
+      "abstain": false,
+      "sitasi": [
+        "S1_c28",
+        "S1_c29"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Calon pendaki wajib menunjukkan eTiket, kartu identitas, dan surat keterangan sehat saat check in.",
+          "sitasi": [
+            "S1_c28"
+          ],
+          "aturan": "R05"
+        },
+        {
+          "klaim": "Pendaki dapat melakukan pendakian setelah seluruh proses telah selesai dilakukan dan dinyatakan terverifikasi.",
+          "sitasi": [
+            "S1_c29"
+          ],
+          "aturan": "R05"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c24",
+        "S1_c73",
+        "S1_c29",
+        "S1_c28",
+        "S0_c06"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "P02",
+    "jenis": "parafrase",
+    "pertanyaan": "Apakah satu guide yang membawa beban 15 kg masih boleh mendampingi lima pendaki pada pendakian 15 Februari 2026?",
+    "jawaban_benar": "Tidak boleh, karena sejak 1 Januari 2026 satu guide maksimal mendampingi empat pendaki.",
+    "dikecualikan": [
+      "S0_c09",
+      "S1_c32"
+    ],
+    "awal": {
+      "jawaban": "tidak",
+      "sitasi": [
+        "S0_c09",
+        "S1_c32"
+      ],
+      "chunk_terambil": [
+        "S1_c32",
+        "S0_c09",
+        "S1_c34",
+        "S1_c43",
+        "S1_c44"
+      ]
+    },
+    "setelah": {
+      "jawaban": "tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c34",
+        "S1_c43"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pada tanggal 1 Januari 2026, penggunaan 1 (satu) orang guide yang terdata dan tersertifikasi untuk maksimal 4 (empat) orang pendaki dengan beban maksimal 15 kg.",
+          "sitasi": [
+            "S1_c34",
+            "S1_c43"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pada tanggal 1 Januari 2026, rasio 1 guide maksimal 4 pendaki berlaku.",
+          "sitasi": [
+            "S1_c34",
+            "S1_c43"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c34",
+        "S1_c43",
+        "S1_c44",
+        "S1_c48",
+        "S2_c06"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "P03",
+    "jenis": "parafrase",
+    "pertanyaan": "Jika seorang penyedia jasa makanan hanya menyediakan 10 persen produk dari masyarakat kecamatan penyangga, apakah ia sudah memenuhi ketentuan minimal produk lokal?",
+    "jawaban_benar": "Belum, karena ketentuan minimalnya 25 persen produk dari masyarakat kecamatan penyangga.",
+    "dikecualikan": [
+      "S1_c51"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c51"
+      ],
+      "chunk_terambil": [
+        "S0_c17",
+        "S1_c51",
+        "S1_c65",
+        "S1_c52",
+        "S1_c64"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S0_c17"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Penyedia jasa makanan/minuman wajib memastikan minimal 25% produk berasal dari masyarakat kecamatan penyangga.",
+          "sitasi": [
+            "S0_c17"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c17",
+        "S1_c65",
+        "S1_c52",
+        "S1_c64",
+        "S1_c16"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "P04",
+    "jenis": "parafrase",
+    "pertanyaan": "Apakah pendaki yang berumur kurang dari 17 tahun tetap boleh mendaki asalkan membawa surat izin orang tua saja, tanpa pendamping?",
+    "jawaban_benar": "Tidak, karena selain izin tertulis orang tua atau wali, pendaki di bawah 17 tahun wajib didampingi guide atau pendaki berpengalaman yang berusia lebih dari 17 tahun.",
+    "dikecualikan": [
+      "S0_c11",
+      "S1_c33"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S0_c11",
+        "S1_c33"
+      ],
+      "chunk_terambil": [
+        "S0_c11",
+        "S1_c33",
+        "S0_c07",
+        "S1_c32",
+        "S1_c43"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c32",
+        "S0_c07"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki nusantara wajib didampingi pemandu gunung atau pendaki berpengalaman di Gunung Rinjani.",
+          "sitasi": [
+            "S1_c32",
+            "S0_c07"
+          ],
+          "aturan": "R06"
+        },
+        {
+          "klaim": "Jumlah pendaki dalam 1 (satu) kelompok minimal 2 (dua) orang.",
+          "sitasi": [
+            "S1_c32"
+          ],
+          "aturan": "R06"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c07",
+        "S1_c32",
+        "S1_c43",
+        "S1_c56",
+        "S0_c12"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "T01",
+    "jenis": "twist",
+    "pertanyaan": "Pendaki melakukan overtime empat hari karena cuaca ekstrem, lalu melapor dan menyerahkan bukti kepada petugas. Apakah ia tetap didenda dan dimasukkan ke daftar cekal (blacklist) karena melewati batas tiga hari?",
+    "jawaban_benar": "Tidak, ia tidak dikenai denda overtime dan tidak di-blacklist karena penyebab cuaca ekstrem telah dilaporkan dan dibuktikan; pengecualian ini mengalahkan konsekuensi overtime biasa.",
+    "dikecualikan": [
+      "S1_c68",
+      "S0_c22",
+      "S0_c21"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c68",
+        "S0_c22",
+        "S0_c21"
+      ],
+      "chunk_terambil": [
+        "S1_c68",
+        "S0_c21",
+        "S0_c22",
+        "S1_c73",
+        "S1_c61"
+      ]
+    },
+    "setelah": {
+      "jawaban": "tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c61",
+        "S1_c72"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pelanggaran berat akan dimasukkan dalam daftar cekal (blacklist) selama 5 (lima) tahun bagi pendaki.",
+          "sitasi": [
+            "S1_c72"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pelanggaran berat termasuk melewati batas waktu tiga hari untuk overtime.",
+          "sitasi": [
+            "S1_c61"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c73",
+        "S1_c61",
+        "S1_c66",
+        "S1_c64",
+        "S1_c72"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "T02",
+    "jenis": "twist",
+    "pertanyaan": "Seorang pendaki memberi makan monyet di jalur pendakian, lalu berdalih bahwa memancing ikan di tepi Danau Segara Anak juga diperbolehkan. Apakah alasan pengecualian memancing tersebut dapat dipakai untuk membenarkan tindakannya?",
+    "jawaban_benar": "Tidak, pengecualian hanya berlaku sempit untuk memancing ikan di tepi Danau Segara Anak dan tidak memperluas izin untuk memberi makan atau mengganggu satwa lain.",
+    "dikecualikan": [
+      "S1_c55",
+      "S2_c08"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c55",
+        "S2_c08"
+      ],
+      "chunk_terambil": [
+        "S0_c16",
+        "S2_c08",
+        "S1_c55",
+        "S1_c58",
+        "S2_c04"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S0_c12",
+        "S1_c58"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Aturan R15 melarang memberi makan satwa liar, kecuali untuk memancing ikan di tepi Danau Segara Anak.",
+          "sitasi": [
+            "S0_c12"
+          ],
+          "aturan": "R15"
+        },
+        {
+          "klaim": "Pendaki harus mengikuti jalur dan waktu yang tertera pada eTiket, dan tidak boleh menggunakan jalur tidak resmi atau waktu yang tidak ditentukan kecuali ada izin khusus.",
+          "sitasi": [
+            "S0_c12"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Memberi makan monyet di jalur pendakian melanggar aturan karena tidak termasuk dalam pengecualian yang diberikan untuk memancing ikan di Danau Segara Anak.",
+          "sitasi": [
+            "S1_c58"
+          ],
+          "aturan": "R15"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c16",
+        "S1_c58",
+        "S2_c04",
+        "S0_c12",
+        "S1_c57"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "T03",
+    "jenis": "twist",
+    "pertanyaan": "Sejak 1 Januari 2026 seluruh pendaki wajib memiliki asuransi premi premium. Apakah kewajiban itu juga berlaku bagi guide dan porter sehingga mereka harus beralih ke premi premium?",
+    "jawaban_benar": "Tidak, guide dan porter tetap menggunakan asuransi premi standar; kewajiban premi premium hanya berlaku bagi pendaki.",
+    "dikecualikan": [
+      "S0_c10",
+      "S1_c27",
+      "S1_c45",
+      "S2_c06"
+    ],
+    "awal": {
+      "jawaban": "Tidak, kewajiban asuransi premi premium tidak berlaku bagi guide dan porter.",
+      "sitasi": [
+        "S0_c10",
+        "S1_c27",
+        "S1_c45",
+        "S2_c06"
+      ],
+      "chunk_terambil": [
+        "S0_c10",
+        "S1_c27",
+        "S1_c45",
+        "S1_c36",
+        "S2_c06"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Ya, kewajiban memiliki asuransi premi premium berlaku bagi seluruh pendaki, termasuk guide dan porter.",
+      "abstain": false,
+      "sitasi": [
+        "S1_c36"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Sejak 1 Januari 2026 seluruh pendaki wajib memiliki asuransi premium.",
+          "sitasi": [
+            "S1_c36"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c36",
+        "S1_c49",
+        "S1_c32",
+        "S1_c43",
+        "S1_c34"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c36",
+        "mirip_dengan": "S1_c27"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "T04",
+    "jenis": "twist",
+    "pertanyaan": "Apakah refund pada Rekening Pemerintah Lainnya otomatis wajib dibayarkan kepada setiap pendaki yang terdampak gangguan server eRinjani?",
+    "jawaban_benar": "Tidak, refund hanyalah izin bersyarat yang dapat dilakukan pada kondisi tertentu dan bukan kewajiban otomatis tanpa proses.",
+    "dikecualikan": [
+      "S1_c46"
+    ],
+    "awal": {
+      "jawaban": "Tidak",
+      "sitasi": [
+        "S1_c46"
+      ],
+      "chunk_terambil": [
+        "S0_c23",
+        "S1_c31",
+        "S1_c46",
+        "S1_c26",
+        "S1_c35"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Tidak",
+      "abstain": false,
+      "sitasi": [
+        "S1_c31"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Refund pada Rekening Pemerintah Lainnya (RPL) dapat dilakukan apabila terjadi penutupan insidental, force majeure, gangguan pada server, gangguan pada sistem aplikasi eRinjani, gangguan pada jaringan internet dan gangguan pada perangkat pendukung layanan aplikasi di lapangan.",
+          "sitasi": [
+            "S1_c31"
+          ],
+          "aturan": "R22"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c23",
+        "S1_c31",
+        "S1_c26",
+        "S1_c35",
+        "S1_c42"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c31",
+        "mirip_dengan": "S1_c46"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "M01",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pendaki mancanegara ingin mendaki dan berencana membawa makanan dalam kemasan kaleng. Ketentuan apa yang harus dipenuhinya terkait jasa pendamping dan wadah makanan?",
+    "jawaban_benar": "Ia wajib menggunakan jasa Trekking Organizer dan wajib mewadahi makanan dan minuman dengan wadah guna ulang yang dapat diisi ulang serta tidak dalam kemasan styrofoam, kaca, atau kaleng.",
+    "dikecualikan": [
+      "S1_c51",
+      "S1_c33"
+    ],
+    "awal": {
+      "jawaban": "Pendaki mancanegara wajib menggunakan wadah yang dapat digunakan ulang (reuse) dan dapat diisi ulang (refill), serta tidak boleh menggunakan kemasan styrofoam, kaca, dan kaleng. Jasa pendamping harus memenuhi syarat sebagai guide atau pendaki berpengalaman yang berusia lebih dari 17 tahun.",
+      "sitasi": [
+        "S1_c51",
+        "S1_c33"
+      ],
+      "chunk_terambil": [
+        "S0_c15",
+        "S1_c51",
+        "S1_c33",
+        "S1_c58",
+        "S1_c44"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Pendaki mancanegara dilarang membawa makanan dalam kemasan kaleng karena melanggar aturan wadah makanan yang harus menggunakan wadah guna ulang dan dapat diisi ulang.",
+      "abstain": false,
+      "sitasi": [
+        "S1_c58",
+        "S0_c15"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Makanan/minuman untuk kegiatan pendakian harus menggunakan wadah guna ulang dan dapat diisi ulang. Kemasan styrofoam, kaca, dan kaleng dilarang sesuai ketentuan SOP.",
+          "sitasi": [
+            "S0_c15"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Membawa makanan dan minuman dalam kemasan Styrofoam, kaca dan kaleng dilarang.",
+          "sitasi": [
+            "S1_c58"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c15",
+        "S1_c58",
+        "S1_c44",
+        "S1_c55",
+        "S0_c17"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "M02",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Apa saja syarat kelompok dan syarat tambahan bagi pendaki berusia 16 tahun yang ingin mendaki bersama kelompoknya?",
+    "jawaban_benar": "Kelompok minimal beranggotakan dua orang, dan pendaki di bawah 17 tahun wajib didampingi guide atau pendaki berpengalaman di atas 17 tahun serta menyerahkan izin tertulis orang tua atau wali.",
+    "dikecualikan": [
+      "S0_c07",
+      "S0_c11",
+      "S1_c33",
+      "S1_c32"
+    ],
+    "awal": {
+      "jawaban": "Syarat kelompok: kelompok minimal 2 orang. Syarat tambahan: pendaki berusia 16 tahun wajib didampingi guide atau pendaki berpengalaman yang berusia lebih dari 17 tahun, serta harus menyerahkan izin tertulis/pernyataan dari orang tua atau wali.",
+      "sitasi": [
+        "S0_c07",
+        "S0_c11",
+        "S1_c33",
+        "S1_c32"
+      ],
+      "chunk_terambil": [
+        "S0_c11",
+        "S1_c33",
+        "S0_c07",
+        "S1_c32",
+        "S1_c43"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Syarat kelompok dan syarat tambahan bagi pendaki berusia 16 tahun yang ingin mendaki bersama kelompoknya adalah: (1) Pendaki harus melakukan registrasi di aplikasi eRinjani atau melalui TO; (2) Pendaki harus membawa perlengkapan standar pendakian; (3) Pendaki harus memenuhi ketentuan penggunaan guide dan porter sesuai dengan ketentuan yang berlaku; (4) Pendaki harus melakukan pack out dan melapor kepada petugas di pintu keluar pendakian.",
+      "abstain": false,
+      "sitasi": [
+        "S1_c25",
+        "S1_c43",
+        "S1_c30"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pendaki harus melakukan registrasi di aplikasi eRinjani atau melalui TO.",
+          "sitasi": [
+            "S1_c25"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki harus membawa perlengkapan standar pendakian.",
+          "sitasi": [
+            "S1_c43"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki harus memenuhi ketentuan penggunaan guide dan porter sesuai dengan ketentuan yang berlaku.",
+          "sitasi": [
+            "S1_c43"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Pendaki harus melakukan pack out dan melapor kepada petugas di pintu keluar pendakian.",
+          "sitasi": [
+            "S1_c30"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c15",
+        "S1_c43",
+        "S1_c24",
+        "S1_c25",
+        "S1_c30"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "M03",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Dokumen apa yang harus ditunjukkan saat check in, dan apa yang harus dilakukan terkait barang bawaan berpotensi sampah sebelum check in?",
+    "jawaban_benar": "Saat check in wajib menunjukkan eTiket, kartu identitas yang berlaku, dan surat keterangan sehat; sebelum check in wajib melakukan pack in dengan wadah guna ulang dan menunjukkan perlengkapan standar serta barang berpotensi sampah untuk dicocokkan dengan checklist.",
+    "dikecualikan": [
+      "S0_c04",
+      "S1_c28"
+    ],
+    "awal": {
+      "jawaban": "Saat check in, calon pendaki harus menunjukkan eTiket, identitas yang berlaku, dan surat keterangan sehat. Sebelum check in, calon pendaki harus melakukan pack in dengan menunjukkan perlengkapan standar pendakian dan barang bawaan berpotensi sampah yang telah mewadahi ulang, serta memperbaharui data barang bawaan berpotensi sampah di aplikasi eRinjani.",
+      "sitasi": [
+        "S0_c04",
+        "S1_c28"
+      ],
+      "chunk_terambil": [
+        "S1_c28",
+        "S0_c05",
+        "S1_c49",
+        "S0_c04",
+        "S1_c19"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Dokumen yang harus ditunjukkan saat check in adalah eTiket, kartu identitas, dan surat keterangan sehat. Terkait barang bawaan berpotensi sampah, pendaki harus menggunakan wadah guna ulang, menunjukkan barang bawaan tersebut kepada petugas, dan memperbaharui data di aplikasi eRinjani.",
+      "abstain": false,
+      "sitasi": [
+        "S0_c05"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Calon pendaki wajib melakukan check in dengan menunjukkan dokumen persyaratan pendakian berupa eTiket, kartu identitas dan surat keterangan sehat.",
+          "sitasi": [],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Sebelum check-in, calon pendaki melakukan pack-in: menggunakan wadah guna ulang untuk barang berpotensi sampah, menunjukkan perlengkapan standar serta barang berpotensi sampah, dan mencocokkannya dengan checklist.",
+          "sitasi": [
+            "S0_c05"
+          ],
+          "aturan": "R04"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c37",
+        "S0_c05",
+        "S1_c49",
+        "S1_c21",
+        "S1_c19"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [
+      {
+        "chunk_baru": "S1_c37",
+        "mirip_dengan": "S1_c28"
+      }
+    ],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  },
+  {
+    "id": "M04",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Apa ketentuan umum overtime dan bagaimana bila overtime terjadi karena kecelakaan atau cedera?",
+    "jawaban_benar": "Overtime maksimal tiga hari dan pendaki wajib melapor serta membayar denda, tetapi bila overtime karena sakit, cuaca ekstrem, atau kecelakaan/cedera disertai pelaporan dan bukti, pendaki tidak dikenai denda dan tidak di-blacklist.",
+    "dikecualikan": [
+      "S1_c68",
+      "S0_c21",
+      "S1_c73"
+    ],
+    "awal": {
+      "jawaban": "Ketentuan umum overtime adalah maksimal 3 hari, pendaki wajib melapor dan membayar denda jika melebihi durasi. Jika overtime terjadi karena kecelakaan atau cedera, pendaki tidak dikenai denda dan tidak di-blacklist jika melapor serta menyerahkan bukti ke petugas.",
+      "sitasi": [
+        "S1_c68",
+        "S0_c21",
+        "S1_c73"
+      ],
+      "chunk_terambil": [
+        "S0_c22",
+        "S1_c68",
+        "S0_c21",
+        "S2_c08",
+        "S1_c73"
+      ]
+    },
+    "setelah": {
+      "jawaban": "Ketentuan umum overtime adalah pendaki dikenai denda dan di-blacklist. Jika overtime terjadi karena kecelakaan atau cedera, pendaki tidak dikenai denda dan tidak di-blacklist jika melapor serta menyerahkan bukti kepada petugas.",
+      "abstain": false,
+      "sitasi": [
+        "S0_c22",
+        "S2_c08"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Overtime biasanya dikenai denda dan di-blacklist.",
+          "sitasi": [
+            "S0_c22"
+          ],
+          "aturan": "R08"
+        },
+        {
+          "klaim": "Jika overtime disebabkan kecelakaan atau cedera, pendaki tidak dikenai denda dan tidak di-blacklist jika melapor dan menyerahkan bukti.",
+          "sitasi": [
+            "S2_c08"
+          ],
+          "aturan": "R08"
+        }
+      ],
+      "chunk_terambil": [
+        "S0_c22",
+        "S2_c08",
+        "S1_c40",
+        "S1_c54",
+        "S0_c23"
+      ]
+    },
+    "peringatan": [],
+    "chunk_mirip": [],
+    "jawaban_berubah": null,
+    "tetap_benar": null,
+    "sitasi_terbukti_dipakai": null,
+    "catatan": null
+  }
+]
