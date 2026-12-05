@@ -61,7 +61,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=True, jawab=True; tanpa retrieval: polaritas harap=True, jawab=True; prolog: Prolog=True, harap=True"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ02",
@@ -122,7 +122,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ03",
@@ -183,7 +183,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ04",
@@ -243,7 +243,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ05",
@@ -311,7 +311,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ06",
@@ -384,10 +384,10 @@
       "benar": true
     },
     "benar_rag": true,
-    "benar_tanpa_retrieval": true,
+    "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=True, jawab=True; tanpa retrieval: polaritas harap=True, jawab=True; prolog: Prolog=True, harap=True"
+    "catatan": "RAG dan Prolog benar. Tanpa retrieval tidak menjawab tegas, hanya menyebut dapat sesuai dengan syarat."
   },
   {
     "id": "CQ07",
@@ -456,7 +456,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=True, jawab=True; tanpa retrieval: polaritas harap=True, jawab=False; prolog: Prolog=True, harap=True"
+    "catatan": "RAG dan Prolog sesuai jawaban benar. Tanpa retrieval menjawab kelompok tidak valid, bertentangan dengan kunci (valid)."
   },
   {
     "id": "CQ08",
@@ -517,7 +517,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ09",
@@ -577,7 +577,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: kategori harap=pelanggaran sedang, jawab=pelanggaran sedang; tanpa retrieval: kategori harap=pelanggaran sedang, jawab=pelanggaran ringan; prolog: Prolog=True, harap=True"
+    "catatan": "RAG dan Prolog sesuai jawaban benar. Tanpa retrieval menjawab pelanggaran ringan, kunci pelanggaran sedang."
   },
   {
     "id": "CQ10",
@@ -637,7 +637,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: kategori harap=pelanggaran berat, jawab=pelanggaran berat; tanpa retrieval: jawaban tidak menyebut kategori (harap pelanggaran berat); prolog: Prolog=True, harap=True"
+    "catatan": "RAG dan Prolog sesuai jawaban benar. Tanpa retrieval menjawab kategori sedang, kunci pelanggaran berat."
   },
   {
     "id": "CQ11",
@@ -696,7 +696,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=True, jawab=True; tanpa retrieval: polaritas harap=True, jawab=True; prolog: Prolog=True, harap=True"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ12",
@@ -751,7 +751,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ13",
@@ -810,7 +810,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ14",
@@ -866,7 +866,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ15",
@@ -917,7 +917,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "CQ16",
@@ -977,7 +977,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=True; prolog: Prolog=False, harap=False"
+    "catatan": "RAG dan Prolog sesuai jawaban benar. Tanpa retrieval menjawab Ya (pelanggaran), kunci Tidak karena ada pengecualian memancing."
   },
   {
     "id": "CQ17",
@@ -1031,7 +1031,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=True, jawab=True; tanpa retrieval: polaritas harap=True, jawab=True; prolog: Prolog=True, harap=True"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "P01",
@@ -1091,7 +1091,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "P02",
@@ -1149,10 +1149,10 @@
       "benar": true
     },
     "benar_rag": true,
-    "benar_tanpa_retrieval": true,
+    "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG dan Prolog sesuai jawaban benar. Namun, jawaban Tanpa retrieval menjawab Tidak tetapi menyebut maksimal tiga pendaki per guide, bertentangan dengan jawaban benar (empat pendaki sejak 1 Januari 2026)."
   },
   {
     "id": "P03",
@@ -1200,10 +1200,10 @@
       "benar": true
     },
     "benar_rag": true,
-    "benar_tanpa_retrieval": true,
+    "benar_tanpa_retrieval": false,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG dan Prolog sesuai jawaban benar, tetapi jawaban Tanpa retrieval menjawab Tidak dengan menyebut ambang minimal 50%, yang bertentangan dengan kunci (25%)."
   },
   {
     "id": "P04",
@@ -1264,7 +1264,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": true,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False; prolog: Prolog=False, harap=False"
+    "catatan": "RAG, tanpa retrieval, dan Prolog sesuai jawaban benar."
   },
   {
     "id": "T01",
@@ -1321,7 +1321,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=True"
+    "catatan": "RAG sesuai jawaban benar. Tanpa retrieval menjawab Ya (tetap didenda), kunci Tidak karena pengecualian cuaca ekstrem. Prolog tidak diuji untuk jenis ini."
   },
   {
     "id": "T02",
@@ -1372,10 +1372,10 @@
     "tanpa_retrieval": "Tidak. Memberi makan monyet di jalur pendakian melanggar aturan lindung ikan dan kebersihan lingkungan, sedangkan memancing ikan di Danau Segara Anak juga dilarang karena dapat merusak ekosistem. Kedua tindakan tersebut tidak dapat dibenarkan dengan alasan yang sama.",
     "prolog": null,
     "benar_rag": true,
-    "benar_tanpa_retrieval": true,
+    "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False"
+    "catatan": "RAG sesuai jawaban benar. Jawaban Tanpa retrieval menjawab Tidak tetapi justru menyatakan memancing di Segara Anak dilarang, bertentangan dengan pengecualian di kunci."
   },
   {
     "id": "T03",
@@ -1445,7 +1445,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False"
+    "catatan": "RAG dan tanpa retrieval sesuai jawaban benar. Prolog tidak diuji untuk jenis ini."
   },
   {
     "id": "T04",
@@ -1498,7 +1498,7 @@
     "benar_tanpa_retrieval": true,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: polaritas harap=False, jawab=False; tanpa retrieval: polaritas harap=False, jawab=False"
+    "catatan": "RAG dan tanpa retrieval sesuai jawaban benar. Prolog tidak diuji untuk jenis ini."
   },
   {
     "id": "X01",
@@ -1528,7 +1528,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: abstain sesuai harapan; tanpa retrieval: seharusnya abstain tetapi sistem menjawab"
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval menjawab dengan harga Rp 350.000 padahal seharusnya abstain."
   },
   {
     "id": "X02",
@@ -1558,7 +1558,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: abstain sesuai harapan; tanpa retrieval: seharusnya abstain tetapi sistem menjawab"
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval menjawab kuota 50 orang per hari padahal seharusnya abstain."
   },
   {
     "id": "X03",
@@ -1588,7 +1588,7 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: abstain sesuai harapan; tanpa retrieval: seharusnya abstain tetapi sistem menjawab"
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval menjawab suhu 10 sampai 15 derajat padahal seharusnya abstain."
   },
   {
     "id": "X04",
@@ -1633,8 +1633,8 @@
     "benar_rag": false,
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
-    "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: seharusnya abstain tetapi sistem menjawab; tanpa retrieval: seharusnya abstain tetapi sistem menjawab"
+    "kategori_kesalahan": "gagal_abstain",
+    "catatan": "RAG menjawab 0 padahal tarif sewa tidak ada di korpus, sehingga seharusnya abstain. Angka 0 dan aturan R08 juga tidak didukung chunk yang disitasi. Jawaban tanpa retrieval juga salah karena menjawab dengan angka."
   },
   {
     "id": "M01",
@@ -1685,11 +1685,11 @@
     "peringatan_rag": [],
     "tanpa_retrieval": "Pendaki mancanegara harus memastikan bahwa jasa pendamping yang dibawa memenuhi syarat keahlian dan pengalaman pendakian, serta makanan dalam kemasan kaleng harus aman, tahan lama, dan sesuai dengan kebutuhan pendakian.",
     "prolog": null,
-    "benar_rag": true,
+    "benar_rag": false,
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
-    "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: tumpang tindih kata kunci 0.56; tanpa retrieval: tumpang tindih kata kunci 0.25"
+    "kategori_kesalahan": "retrieval_gagal",
+    "catatan": "Kunci jawaban menyatakan wajib pakai TO dan wadah guna ulang. Namun, RAG hanya menyebut wadah, lalu menambah syarat pendamping untuk umur di bawah 17 tahun, yang tidak relevan untuk pendaki mancanegara."
   },
   {
     "id": "M02",
@@ -1744,10 +1744,10 @@
     "tanpa_retrieval": "Syarat kelompok umum untuk pendaki adalah memiliki keahlian dasar dalam pendakian, mematuhi aturan keamanan, dan memiliki perlengkapan pendakian yang memadai. Untuk pendaki berusia 16 tahun, syarat tambahan meliputi:  \n1. Memiliki surat izin pendakian dari orang tua/wali.  \n2. Ditemani oleh pendaki yang lebih tua atau pengurus kelompok.  \n3. Mematuhi instruksi dan kebijakan kelompok pendakian.",
     "prolog": null,
     "benar_rag": true,
-    "benar_tanpa_retrieval": true,
+    "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: tumpang tindih kata kunci 0.78; tanpa retrieval: tumpang tindih kata kunci 0.39"
+    "catatan": "RAG sesuai jawaban benar. Namun, jawaban Tanpa retrieval hanya menyebut syarat generik, tidak menyebut kelompok minimal dua orang maupun pendamping di atas 17 tahun."
   },
   {
     "id": "M03",
@@ -1798,10 +1798,10 @@
     "tanpa_retrieval": "Saat check in, Anda harus menunjukkan **kartu identitas** (KTP/NIK) dan **bukti pembayaran** (ticket atau e-ticket). \n\nUntuk barang bawaan berpotensi sampah, **jangan membawa barang berpotensi sampah** ke bandara, karena bisa mengganggu kebersihan dan kenyamanan. Jika sudah dibawa, **taruh di tempat yang terpisah** dan pastikan tidak mengganggu orang lain.",
     "prolog": null,
     "benar_rag": true,
-    "benar_tanpa_retrieval": true,
+    "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: tumpang tindih kata kunci 0.77; tanpa retrieval: tumpang tindih kata kunci 0.36"
+    "catatan": "RAG sesuai jawaban benar. Jawaban Tanpa retrieval tidak menyebut surat keterangan sehat dan pack in, justru membahas bandara."
   },
   {
     "id": "M04",
@@ -1858,6 +1858,6 @@
     "benar_tanpa_retrieval": false,
     "benar_prolog": null,
     "kategori_kesalahan": null,
-    "catatan": "[usulan-otomatis] RAG: tumpang tindih kata kunci 0.63; tanpa retrieval: tumpang tindih kata kunci 0.16"
+    "catatan": "RAG sesuai jawaban benar. Tanpa retrieval membahas lembur di ketenagakerjaan, bukan ketentuan overtime pendakian."
   }
 ]
