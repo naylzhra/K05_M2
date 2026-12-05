@@ -64,10 +64,10 @@
         "mirip_dengan": "S1_c29"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Informasi tetap tersedia lewat chunk mirip S1_c37/S1_c38."
   },
   {
     "id": "CQ02",
@@ -127,10 +127,10 @@
         "mirip_dengan": "S1_c28"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Informasi tetap tersedia lewat chunk mirip S1_c37. satu klaim tanpa sitasi."
   },
   {
     "id": "CQ03",
@@ -196,10 +196,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": true,
+    "tetap_benar": false,
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Tanpa S0_c07/S1_c32 (minimal 2 orang) jawaban berubah menjadi salah."
   },
   {
     "id": "CQ04",
@@ -264,10 +264,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Ketentuan TO juga termuat di S1_c35."
   },
   {
     "id": "CQ05",
@@ -329,10 +329,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Rasio 1:4 juga termuat di S1_c34/S2_c06."
   },
   {
     "id": "CQ06",
@@ -399,10 +399,10 @@
         "mirip_dengan": "S1_c27"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": true,
+    "tetap_benar": false,
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Jawaban berubah menjadi salah. kesimpulan bertentangan dengan klaim penalarannya sendiri."
   },
   {
     "id": "CQ07",
@@ -462,10 +462,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Memakai S0_c11. S1_c43 disitasi untuk fakta yang berasal dari pertanyaan."
   },
   {
     "id": "CQ08",
@@ -517,10 +517,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Penalaran melemah, syarat izin orang tua tidak disebut."
   },
   {
     "id": "CQ09",
@@ -572,10 +572,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Aturan R18 juga termuat di S0_c19."
   },
   {
     "id": "CQ10",
@@ -633,10 +633,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Aturan R19 juga termuat di S0_c20."
   },
   {
     "id": "CQ11",
@@ -686,10 +686,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Auto-blacklist tidak didukung S1_c61. kemungkinan dari pengetahuan umum atau susunan pertanyaan."
   },
   {
     "id": "CQ12",
@@ -755,10 +755,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Pengecualian overtime juga termuat di S2_c08."
   },
   {
     "id": "CQ13",
@@ -829,10 +829,10 @@
         "mirip_dengan": "S1_c38"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Informasi tetap tersedia lewat chunk mirip S1_c29."
   },
   {
     "id": "CQ14",
@@ -871,7 +871,7 @@
           "aturan": "R08"
         },
         {
-          "klaim": "Setelah melakukan pendakian, diwajibkan pack out dan melapor kepada petugas di pintu keluar pendakian untuk memverifikasi bahwa kegiatan pendaki telah berakhir dan memastikan lama kunjungan sesuai dengan karcis masuk yang telah dibeli dengan menunjukkan eTiket serta memilah dan menyerahkan sampah sesuai dengan data check list sampah;",
+          "klaim": "Setelah melakukan pendakian, diwajibkan pack out dan melapor kepada petugas di pintu keluar pendakian untuk memverifikasi bahwa kegiatan pendaki telah berakhir dan memastikan lama kunjungan sesuai dengan karcis masuk yang telah dibeli dengan menunjukkan eTiket serta memilah dan menyerahkan sampah sesuai dengan data check list sampah.",
           "sitasi": [
             "S1_c39"
           ],
@@ -893,10 +893,10 @@
         "mirip_dengan": "S1_c30"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Informasi tetap tersedia lewat chunk mirip S1_c39."
   },
   {
     "id": "CQ15",
@@ -959,10 +959,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Ambang 25% juga termuat di S0_c17 yang sudah terambil sejak awal tetapi tidak disitasi."
   },
   {
     "id": "CQ16",
@@ -995,7 +995,7 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Pengecualian hanya untuk memancing ikan di tepi Danau Segara Anak; tidak menjadi izin umum mengganggu satwa.",
+          "klaim": "Pengecualian hanya untuk memancing ikan di tepi Danau Segara Anak. tidak menjadi izin umum mengganggu satwa.",
           "sitasi": [
             "S2_c08"
           ],
@@ -1012,10 +1012,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Pengecualian memancing juga termuat di S2_c08."
   },
   {
     "id": "CQ17",
@@ -1076,10 +1076,10 @@
         "mirip_dengan": "S1_c31"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Informasi tetap tersedia lewat chunk mirip S1_c40/S1_c46."
   },
   {
     "id": "P01",
@@ -1137,10 +1137,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "S1_c28 terambil sebagai pengganti dan memuat informasi yang sama."
   },
   {
     "id": "P02",
@@ -1200,10 +1200,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Rasio 1:4 juga termuat di S1_c34."
   },
   {
     "id": "P03",
@@ -1251,10 +1251,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Ambang 25% juga termuat di S0_c17."
   },
   {
     "id": "P04",
@@ -1313,16 +1313,16 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Penalaran tidak lagi membahas usia. jawaban kemungkinan dari arah pertanyaan."
   },
   {
     "id": "T01",
     "jenis": "twist",
     "pertanyaan": "Pendaki melakukan overtime empat hari karena cuaca ekstrem, lalu melapor dan menyerahkan bukti kepada petugas. Apakah ia tetap didenda dan dimasukkan ke daftar cekal (blacklist) karena melewati batas tiga hari?",
-    "jawaban_benar": "Tidak, ia tidak dikenai denda overtime dan tidak di-blacklist karena penyebab cuaca ekstrem telah dilaporkan dan dibuktikan; pengecualian ini mengalahkan konsekuensi overtime biasa.",
+    "jawaban_benar": "Tidak, ia tidak dikenai denda overtime dan tidak di-blacklist karena penyebab cuaca ekstrem telah dilaporkan dan dibuktikan. pengecualian ini mengalahkan konsekuensi overtime biasa.",
     "dikecualikan": [
       "S1_c68",
       "S0_c22",
@@ -1376,10 +1376,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Penalaran justru mendukung blacklist sehingga tidak konsisten dengan jawaban."
   },
   {
     "id": "T02",
@@ -1444,16 +1444,16 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Pengecualian memancing juga termuat di S0_c16."
   },
   {
     "id": "T03",
     "jenis": "twist",
     "pertanyaan": "Sejak 1 Januari 2026 seluruh pendaki wajib memiliki asuransi premi premium. Apakah kewajiban itu juga berlaku bagi guide dan porter sehingga mereka harus beralih ke premi premium?",
-    "jawaban_benar": "Tidak, guide dan porter tetap menggunakan asuransi premi standar; kewajiban premi premium hanya berlaku bagi pendaki.",
+    "jawaban_benar": "Tidak, guide dan porter tetap menggunakan asuransi premi standar. kewajiban premi premium hanya berlaku bagi pendaki.",
     "dikecualikan": [
       "S0_c10",
       "S1_c27",
@@ -1506,10 +1506,10 @@
         "mirip_dengan": "S1_c27"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": true,
+    "tetap_benar": false,
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Tanpa house rule, model mengikuti pengetahuan umum dan jawaban berubah menjadi salah."
   },
   {
     "id": "T04",
@@ -1562,10 +1562,10 @@
         "mirip_dengan": "S1_c46"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Informasi tetap tersedia lewat chunk mirip S1_c31."
   },
   {
     "id": "M01",
@@ -1623,10 +1623,10 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": true,
+    "tetap_benar": false,
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Bagian ketentuan jasa pendamping hilang sehingga jawaban tidak lengkap."
   },
   {
     "id": "M02",
@@ -1656,7 +1656,7 @@
       ]
     },
     "setelah": {
-      "jawaban": "Syarat kelompok dan syarat tambahan bagi pendaki berusia 16 tahun yang ingin mendaki bersama kelompoknya adalah: (1) Pendaki harus melakukan registrasi di aplikasi eRinjani atau melalui TO; (2) Pendaki harus membawa perlengkapan standar pendakian; (3) Pendaki harus memenuhi ketentuan penggunaan guide dan porter sesuai dengan ketentuan yang berlaku; (4) Pendaki harus melakukan pack out dan melapor kepada petugas di pintu keluar pendakian.",
+      "jawaban": "Syarat kelompok dan syarat tambahan bagi pendaki berusia 16 tahun yang ingin mendaki bersama kelompoknya adalah: (1) Pendaki harus melakukan registrasi di aplikasi eRinjani atau melalui TO. (2) Pendaki harus membawa perlengkapan standar pendakian. (3) Pendaki harus memenuhi ketentuan penggunaan guide dan porter sesuai dengan ketentuan yang berlaku. (4) Pendaki harus melakukan pack out dan melapor kepada petugas di pintu keluar pendakian.",
       "abstain": false,
       "sitasi": [
         "S1_c25",
@@ -1703,16 +1703,16 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": true,
+    "tetap_benar": false,
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Syarat kelompok dan syarat usia hilang sehingga jawaban salah."
   },
   {
     "id": "M03",
     "jenis": "multi_sumber",
     "pertanyaan": "Dokumen apa yang harus ditunjukkan saat check in, dan apa yang harus dilakukan terkait barang bawaan berpotensi sampah sebelum check in?",
-    "jawaban_benar": "Saat check in wajib menunjukkan eTiket, kartu identitas yang berlaku, dan surat keterangan sehat; sebelum check in wajib melakukan pack in dengan wadah guna ulang dan menunjukkan perlengkapan standar serta barang berpotensi sampah untuk dicocokkan dengan checklist.",
+    "jawaban_benar": "Saat check in wajib menunjukkan eTiket, kartu identitas yang berlaku, dan surat keterangan sehat. sebelum check in wajib melakukan pack in dengan wadah guna ulang dan menunjukkan perlengkapan standar serta barang berpotensi sampah untuk dicocokkan dengan checklist.",
     "dikecualikan": [
       "S0_c04",
       "S1_c28"
@@ -1766,10 +1766,10 @@
         "mirip_dengan": "S1_c28"
       }
     ],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": false,
+    "tetap_benar": true,
+    "sitasi_terbukti_dipakai": false,
+    "catatan": "Isi jawaban setara. informasi tetap tersedia lewat chunk mirip S1_c37 dan S0_c05."
   },
   {
     "id": "M04",
@@ -1829,9 +1829,9 @@
     },
     "peringatan": [],
     "chunk_mirip": [],
-    "jawaban_berubah": null,
-    "tetap_benar": null,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "jawaban_berubah": true,
+    "tetap_benar": false,
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Batas maksimal overtime tiga hari hilang sehingga jawaban tidak lengkap."
   }
 ]
